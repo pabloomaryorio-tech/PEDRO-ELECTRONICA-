@@ -10,7 +10,7 @@
   {
     "id": 4,
     "nombre": "CARGADOR ROYALCELL I PHONE 4.8 AMP.",
-    "precio": 4550,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/PxSyymsB/cargador5A.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -27,23 +27,16 @@
   {
     "id": 14,
     "nombre": "CARGADOR PUXIDA IPHONE 4.2",
-    "precio": 5950,
+    "precio": 6550,
     "foto": "https://i.postimg.cc/MH2rXtkX/Whats-App-Image-2025-09-10-at-20-57-10-2.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
-  },
-  {
-    "id": 16,
-    "nombre": "CARGADOR PUXIDA V8 3.1",
-    "precio": 3450,
-    "foto": "https://i.postimg.cc/025bhs3X/Whats-App-Image-2025-09-10-at-23-33-24.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989866378
   },
   {
     "id": 18,
     "nombre": "CARGADOR ROYALCEL V8 5 AMP.",
-    "precio": 4100,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/43XfHbgL/Whats-App-Image-2025-09-10-at-20-57-09-1.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -52,10 +45,11 @@
   {
     "id": 20,
     "nombre": "CARGADOR CABEZAL I PHONE USB C 18W",
-    "precio": 3350,
+    "precio": 3500,
     "foto": "https://i.postimg.cc/zGfFFRHP/TMCC607.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989195906
   },
   {
     "id": 26,
@@ -254,10 +248,11 @@
   {
     "id": 85,
     "nombre": "PISTOLA DE RIEGO PARA MANGUERA",
-    "precio": 7500,
+    "precio": 7850,
     "foto": "https://i.postimg.cc/QtMngSwy/P550.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795993019328
   },
   {
     "id": 86,
@@ -462,10 +457,11 @@
   {
     "id": 164,
     "nombre": "ADAPTADOR PARA FOCO",
-    "precio": 850,
+    "precio": 950,
     "foto": "https://i.postimg.cc/cCqCLxQr/ADAPTADOR-PARA-FOCO.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990841611
   },
   {
     "id": 165,
@@ -511,39 +507,43 @@
   {
     "id": 181,
     "nombre": "CANDADO DE 25 MM MALETERO",
-    "precio": 1200,
+    "precio": 1300,
     "foto": "https://i.postimg.cc/jdHv7zmY/K20MM.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991310407
   },
   {
     "id": 182,
     "nombre": "CANDADO DE 38 MM MEDIANO ",
-    "precio": 1750,
+    "precio": 1950,
     "foto": "https://i.postimg.cc/vHhfyXCT/0360.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991345095
   },
   {
     "id": 183,
     "nombre": "CANDADO DE 50 MM GRANDE ",
-    "precio": 2650,
+    "precio": 2800,
     "foto": "https://i.postimg.cc/tgKVkcnS/C265.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991374131
   },
   {
     "id": 184,
     "nombre": "CINTA AISLADORA X 10 UNIDADES",
-    "precio": 4000,
+    "precio": 4900,
     "foto": "https://i.postimg.cc/VkTSshgf/1808.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991523734
   },
   {
     "id": 185,
     "nombre": "CINTA METRICA X 3 MTS.",
-    "precio": 1950,
+    "precio": 2100,
     "foto": "https://i.postimg.cc/8P7Nkz0v/1901.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -552,18 +552,20 @@
   {
     "id": 186,
     "nombre": "CINTA METRICA X 5 MTS.",
-    "precio": 2750,
+    "precio": 2850,
     "foto": "https://i.postimg.cc/QMGXyZST/1902.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991774688
   },
   {
     "id": 187,
     "nombre": "CINTA METRICA X 7.5 MTS.",
-    "precio": 4750,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/mDnpmByx/1903.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991797640
   },
   {
     "id": 189,
@@ -576,31 +578,34 @@
   {
     "id": 190,
     "nombre": "ENCHUFE AMERICANO FICHA PLANA",
-    "precio": 750,
+    "precio": 850,
     "foto": "https://i.postimg.cc/kXW2NWMP/Captura-de-pantalla-2025-09-11-161544.png",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990877938
   },
   {
     "id": 191,
     "nombre": "ENCHUFE HEMBRA",
-    "precio": 1150,
+    "precio": 1250,
     "foto": "https://i.postimg.cc/rygDfx7B/Captura-de-pantalla-2025-09-11-170802.png",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990901266
   },
   {
     "id": 192,
     "nombre": "ENCHUFE MACHO",
-    "precio": 1150,
+    "precio": 1250,
     "foto": "https://i.postimg.cc/kMzJpGYM/Whats-App-Image-2025-09-10-at-20-57-08-1.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990914042
   },
   {
     "id": 193,
     "nombre": "LAPIZ TESTER",
-    "precio": 4300,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/MGDwzb0x/Captura-de-pantalla-2025-09-11-171216.png",
     "categoria": "ELECTRICIDAD ",
     "suspendido": false,
@@ -609,31 +614,34 @@
   {
     "id": 196,
     "nombre": "TRIPLE PIRAMIDE",
-    "precio": 2400,
+    "precio": 2650,
     "foto": "https://i.postimg.cc/13J5MHL2/Whats-App-Image-2025-09-10-at-20-57-08-3.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991138199
   },
   {
     "id": 197,
     "nombre": "TRIPLE DOBLE PLANO REFORZADO",
-    "precio": 2400,
+    "precio": 2650,
     "foto": "https://i.postimg.cc/L5pT9Lmk/Whats-App-Image-2025-09-10-at-20-57-08-2.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991124942
   },
   {
     "id": 203,
     "nombre": "JOYSTICK PLAY 2",
-    "precio": 9800,
+    "precio": 10300,
     "foto": "https://i.postimg.cc/JhNH1JgQ/Whats-App-Image-2025-09-10-at-20-57-10-3.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990516226
   },
   {
     "id": 206,
     "nombre": "TECLADO INALAMBRICO COLOR",
-    "precio": 13900,
+    "precio": 14600,
     "foto": "https://i.postimg.cc/Dz97RkgG/150T08.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false,
@@ -642,7 +650,7 @@
   {
     "id": 208,
     "nombre": "TECLADO USB GTC ",
-    "precio": 6800,
+    "precio": 7500,
     "foto": "https://i.postimg.cc/j2M0BGxW/2040d8d2-caae-407e-b768-f79d7a4ca61b.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false,
@@ -813,10 +821,11 @@
   {
     "id": 296,
     "nombre": "CARGADOR DE NOTEBOOK C/FICHA LENOVO",
-    "precio": 10950,
+    "precio": 11500,
     "foto": "https://i.postimg.cc/tTwQY1xw/cargadornot.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989350579
   },
   {
     "id": 297,
@@ -830,10 +839,11 @@
   {
     "id": 300,
     "nombre": "CARGADOR CABEZAL I PHONE 20W PATA ARGENTINA USB C",
-    "precio": 4750,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/bvGW4r4w/cabezal20w.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989168954
   },
   {
     "id": 301,
@@ -855,7 +865,7 @@
   {
     "id": 309,
     "nombre": "ZAPATILLA EXAGONAL X 5 BOCAS + 2 USB",
-    "precio": 8700,
+    "precio": 9200,
     "foto": "https://i.postimg.cc/3NSs6qNP/zapaflor.jpg",
     "categoria": "ELECTRICIDAD ",
     "suspendido": false,
@@ -872,10 +882,11 @@
   {
     "id": 318,
     "nombre": "SET DE LLAVES TUBO X 46 PCS.",
-    "precio": 10900,
+    "precio": 11500,
     "foto": "https://i.postimg.cc/9QYQgmV6/SETLLAVE.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795993228228
   },
   {
     "id": 320,
@@ -1079,15 +1090,16 @@
   {
     "id": 376,
     "nombre": "CARGADOR TIPO C 3.1 CON CABLE DESMONTABLE",
-    "precio": 2950,
+    "precio": 3350,
     "foto": "https://i.postimg.cc/g0yHzfQX/IMG-8073.png",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990285209
   },
   {
     "id": 377,
     "nombre": "CARGADOR V8 3,1 CON CABLE DESMONTABLE",
-    "precio": 2850,
+    "precio": 3000,
     "foto": "https://i.postimg.cc/635n9Tds/IMG-8075.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -1096,42 +1108,47 @@
   {
     "id": 379,
     "nombre": "CARGADOR POWER BANK IBEK 20.000 AMP",
-    "precio": 22500,
+    "precio": 24500,
     "foto": "https://i.postimg.cc/PfDYdGDN/IMG-8078.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989737002
   },
   {
     "id": 383,
     "nombre": "TESTER DIGITAL",
-    "precio": 6500,
+    "precio": 6850,
     "foto": "https://i.postimg.cc/HxFpxPfb/IMG-8082.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991020907
   },
   {
     "id": 384,
     "nombre": "CABEZAL ADAPTADOR ENCHUFE",
-    "precio": 750,
+    "precio": 850,
     "foto": "https://i.postimg.cc/FzPwzfdX/IMG-8083.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990859306
   },
   {
     "id": 385,
     "nombre": "PORTA LAMPARA",
-    "precio": 1250,
+    "precio": 1350,
     "foto": "https://i.postimg.cc/JnrTXrWw/IMG-8084.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990963570
   },
   {
     "id": 388,
     "nombre": "SET DE LLAVES TUBO X 53 PIEZAS",
-    "precio": 16400,
+    "precio": 16950,
     "foto": "https://i.postimg.cc/tRWdhrb9/IMG-8086.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795993254908
   },
   {
     "id": 390,
@@ -1152,42 +1169,47 @@
   {
     "id": 394,
     "nombre": "LLAVE FRANCESA DE 10 PULGADAS",
-    "precio": 7600,
+    "precio": 8300,
     "foto": "https://i.postimg.cc/k4V0j0sq/IMG-8093.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992811304
   },
   {
     "id": 395,
     "nombre": "PICO LORO",
-    "precio": 8900,
+    "precio": 9750,
     "foto": "https://i.postimg.cc/ZKmQ3B1g/IMG-8092.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992973896
   },
   {
     "id": 396,
     "nombre": "LLAVES ALLEN X 9 PIEZAS GRANDE",
-    "precio": 5300,
+    "precio": 5850,
     "foto": "https://i.postimg.cc/526SFf2x/IMG-8103.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992881089
   },
   {
     "id": 397,
     "nombre": "LLAVES TORK X 9 PIEZAS GRANDE",
-    "precio": 5400,
+    "precio": 5900,
     "foto": "https://i.postimg.cc/90DQYgRz/IMG-8101.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992900385
   },
   {
     "id": 398,
     "nombre": "PINZA UNIVERSAL DE 6 PULGADAS",
-    "precio": 5800,
+    "precio": 6400,
     "foto": "https://i.postimg.cc/K82gmFgy/IMG-8109.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992996072
   },
   {
     "id": 399,
@@ -1208,15 +1230,16 @@
   {
     "id": 402,
     "nombre": "GAS PARA ENCENDEDORES  250 CM",
-    "precio": 4500,
+    "precio": 4750,
     "foto": "https://i.postimg.cc/bwxkndjP/IMG-8115.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992029270
   },
   {
     "id": 403,
     "nombre": "CABLE PARA AUTO BOOSTER 600 MP",
-    "precio": 10500,
+    "precio": 11000,
     "foto": "https://i.postimg.cc/fLtxJCWQ/IMG-8113.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1241,15 +1264,16 @@
   {
     "id": 409,
     "nombre": "CANDADO DE 32 MM MEDIANO",
-    "precio": 1650,
+    "precio": 1850,
     "foto": "https://i.postimg.cc/nV5n4kHs/IMG-8123.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991326759
   },
   {
     "id": 410,
     "nombre": "CANDADO DE 63 MM EXTRA GRANDE ",
-    "precio": 3950,
+    "precio": 4200,
     "foto": "https://i.postimg.cc/gJ1k2qjr/IMG-8122.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1299,23 +1323,25 @@
   {
     "id": 416,
     "nombre": "CINTA DOBLE FAZ X 3 MT",
-    "precio": 1950,
+    "precio": 2050,
     "foto": "https://i.postimg.cc/ZqKr8Zc2/IMG-8116.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991558489
   },
   {
     "id": 417,
     "nombre": "CINTA METRICA X 10 MTS.",
-    "precio": 5250,
+    "precio": 6250,
     "foto": "https://i.postimg.cc/3JF4nVWF/IMG-8111.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": true
+    "suspendido": false,
+    "fechaIngreso": 1795991657464
   },
   {
     "id": 418,
     "nombre": "CANILLA ESFERICA METALICA DE 1/2 PULGADAS COMUN",
-    "precio": 2850,
+    "precio": 3000,
     "foto": "https://i.postimg.cc/dQmVYdvq/IMG-8095.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -1324,10 +1350,11 @@
   {
     "id": 419,
     "nombre": "GUANTES DE TRABAJO",
-    "precio": 1950,
+    "precio": 2100,
     "foto": "https://i.postimg.cc/P5D7gbnr/IMG-8112.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992098219
   },
   {
     "id": 424,
@@ -1738,7 +1765,7 @@
   {
     "id": 1774984731068,
     "nombre": "CARGADOR ROYALCELL TIPO C 5 AMP",
-    "precio": 4350,
+    "precio": 4750,
     "foto": "https://i.postimg.cc/853wdxZ8/3e50ae9d-e34d-4935-8e8a-2796ee0e1589.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -1747,10 +1774,11 @@
   {
     "id": 1774984831738,
     "nombre": "CARGADOR ROYALCELL V8 2.4 ",
-    "precio": 2650,
+    "precio": 2900,
     "foto": "https://i.postimg.cc/RVTK4jKY/99d6793c-e769-4034-b198-1a6871a94118.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990249225
   },
   {
     "id": 1774985106642,
@@ -1797,10 +1825,11 @@
   {
     "id": 1775836622645,
     "nombre": "CARGADOR CABEZAL I PHONE USB C 35W ",
-    "precio": 4200,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/wTcmfmZw/305165d9-4bad-42ca-8a04-3241b6755551.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989215153
   },
   {
     "id": 1775836947613,
@@ -1840,7 +1869,7 @@
   {
     "id": 1775838202878,
     "nombre": "JOYSTICK PS3 SONY ",
-    "precio": 12750,
+    "precio": 13500,
     "foto": "https://i.postimg.cc/8P2T6KZ1/f0a69fbe-0204-426c-b0d7-dc56b09f5249.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false,
@@ -1899,10 +1928,11 @@
   {
     "id": 1777558837392,
     "nombre": "ZAPATILLA REFORZADO CON CORTE DE CORRIENTE",
-    "precio": 9800,
+    "precio": 10800,
     "foto": "https://i.postimg.cc/zXZRYF8s/855d6868-b81c-4564-b19e-9082196a7f7d.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991248732
   },
   {
     "id": 1777558859216,
@@ -1939,18 +1969,20 @@
   {
     "id": 1778686038377,
     "nombre": "ZAPATILLA REFORZADA SICILIA X 5 MTS CON FICHA DE CORTE ",
-    "precio": 6150,
+    "precio": 6750,
     "foto": "https://i.postimg.cc/Nj4gVYQZ/bfa01d8f-5199-4e15-bf46-1afabc154e43.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991229369
   },
   {
     "id": 1778686085617,
     "nombre": "ZAPATILLA REFORZADA SICILIA X 3 MTS CON FICHA DE CORTE ",
-    "precio": 5150,
+    "precio": 5650,
     "foto": "https://i.postimg.cc/Nj4gVYQZ/bfa01d8f-5199-4e15-bf46-1afabc154e43.jpg",
     "categoria": "ELECTRICIDAD ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991211585
   },
   {
     "id": 1779819492700,
@@ -2014,23 +2046,25 @@
   {
     "id": 1779834989699,
     "nombre": "GUANTE MOTEADO DE TRABAJO ",
-    "precio": 1000,
+    "precio": 1100,
     "foto": "https://i.postimg.cc/D024kfMr/098b3b63-0679-49b8-af1c-8cbdb3fc8a69.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992050758
   },
   {
     "id": 1779835043236,
     "nombre": "DESTORNILLADOR CON MANGO DE GOMA X 6",
-    "precio": 5800,
+    "precio": 6350,
     "foto": "https://i.postimg.cc/Lscj7pSh/c41f3ad7-520a-4b11-a22f-47befd3bbacc.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991923080
   },
   {
     "id": 1779835127068,
     "nombre": "TECLADO NOGA GAMER ",
-    "precio": 9600,
+    "precio": 9950,
     "foto": "https://i.postimg.cc/Ghg8VCJt/aa60f668-e853-418b-90e7-1d894667bb85.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false,
@@ -2047,18 +2081,20 @@
   {
     "id": 1779835327348,
     "nombre": "CARGADOR CABEZAL SAMSUNG 45W USB C ",
-    "precio": 4400,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/MpjTLjpB/62ba990c-3271-4e72-b748-9f60f1f18343.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989278170
   },
   {
     "id": 1780338045015,
     "nombre": "GAS BUTANO CARTUCHO 227G",
-    "precio": 4600,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/yYnnxQ6w/b3332c94-7d98-4d58-b6bb-de5788b939a3.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991962419
   },
   {
     "id": 1781185864416,
@@ -2096,10 +2132,11 @@
   {
     "id": 1781186448716,
     "nombre": "CARGADOR CABEZAL AUTO 45W + ENTRADA TIPO C + USB ",
-    "precio": 3600,
+    "precio": 3950,
     "foto": "https://i.postimg.cc/q7ZLYR1k/72180970-0bf5-4ee0-a319-7e83440ddb8c.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795988871402
   },
   {
     "id": 1781186579653,
@@ -2113,18 +2150,20 @@
   {
     "id": 1781186755747,
     "nombre": "MOUSE PAD ",
-    "precio": 1500,
+    "precio": 1750,
     "foto": "https://i.postimg.cc/SNpGHHfD/271cd949-d847-43d1-bbb9-615e17f169e2.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990720829
   },
   {
     "id": 1781201572987,
     "nombre": "CARGADOR CABEZAL SAMSUNG  + CABLE TIPO C A TIPO C 45W ",
-    "precio": 7200,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/7ZvvKjwP/f557f9c3-c2a8-45e1-a956-e0605f988ae4.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989258041
   },
   {
     "id": 1782415897573,
@@ -2172,10 +2211,11 @@
   {
     "id": 1782416889315,
     "nombre": "CINTA TEFOLON ",
-    "precio": 750,
+    "precio": 850,
     "foto": "https://i.postimg.cc/gkbR31yZ/81b67e37-8ae6-4355-9814-00732618f69e.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991858251
   },
   {
     "id": 1782416930042,
@@ -2188,10 +2228,11 @@
   {
     "id": 1782416978899,
     "nombre": "LLAVE FRANCESA DE 8 PULGADAS ",
-    "precio": 5900,
+    "precio": 6500,
     "foto": "https://i.postimg.cc/P52wsxgp/84616ee1-c882-4817-8efd-3a6c9df2ff14.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992836144
   },
   {
     "id": 1782417026963,
@@ -2221,18 +2262,20 @@
   {
     "id": 1782516254095,
     "nombre": "MOUSE OPTICO NOGA CON CABLE ",
-    "precio": 2500,
+    "precio": 2750,
     "foto": "https://i.postimg.cc/pTncrQdZ/c0d4ae40-bc39-43af-93e1-78fd38b4d56f.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990707397
   },
   {
     "id": 1782516285590,
     "nombre": "MOUSE INALAMBRICO",
-    "precio": 4500,
+    "precio": 4750,
     "foto": "https://i.postimg.cc/NGZf0fmV/60be9a43-7816-4b18-90fa-d75b6182e401.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990632357
   },
   {
     "id": 1782516520620,
@@ -2328,10 +2371,11 @@
   {
     "id": 1785767248063,
     "nombre": "CARGADOR DE BATERIA AUTO - MOTO 12V ",
-    "precio": 25500,
+    "precio": 28500,
     "foto": "https://i.postimg.cc/C503xFZp/c7331f69-5477-4fee-a107-1ba667c3491f.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991483535
   },
   {
     "id": 1785767456841,
@@ -2387,15 +2431,16 @@
   {
     "id": 1785769652318,
     "nombre": "SET DE LLAVES TUBO CAJA X 40 PCS GRANDE ",
-    "precio": 12900,
+    "precio": 13500,
     "foto": "https://i.postimg.cc/ZRmL20BF/9bdbb16a-2538-4dbd-9881-ed5e08070388.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795993209252
   },
   {
     "id": 1785873036391,
     "nombre": "CINTA TEFLON 3/4\"",
-    "precio": 850,
+    "precio": 900,
     "foto": "https://i.postimg.cc/43yn9SGP/df2d7930-6570-417e-9c8d-4a8ad2d5d4f7.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -2404,34 +2449,38 @@
   {
     "id": 1785873136179,
     "nombre": "CUTTER REFORZADO ",
-    "precio": 1450,
+    "precio": 1550,
     "foto": "https://i.postimg.cc/XJV3T2NQ/f4808ac8-dd3a-44d2-bd9a-1ed7042d67ab.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991894825
   },
   {
     "id": 1785873671133,
     "nombre": "MOUSE INALAMBRICO AITECH AI-202",
-    "precio": 3750,
+    "precio": 4100,
     "foto": "https://i.postimg.cc/JnfwRPMT/ef28fd29-56c0-49fb-b950-706ab8acfe4e.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990676149
   },
   {
     "id": 1785873807418,
     "nombre": "CABEZAL HYTOSHY CARGA ULTRA RAPIDA 100W CON ENTRADA USB + C ",
-    "precio": 5700,
+    "precio": 6300,
     "foto": "https://i.postimg.cc/NfLX3D5M/b7dbcb8a-5a2b-4ea1-bbf4-81587eb92564.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795988838432
   },
   {
     "id": 1785873944851,
     "nombre": "CARGADOR ROYALCELL TIPO C 3.4",
-    "precio": 3150,
+    "precio": 3450,
     "foto": "https://i.postimg.cc/pLHFmHqw/111595cd-e846-4a0d-8975-a3f62586d0c8.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990217474
   },
   {
     "id": 1786028659460,
@@ -2501,7 +2550,7 @@
   {
     "id": 1786450274083,
     "nombre": "CARGADOR LEGATUS TIPO C 5 AMP. ",
-    "precio": 4200,
+    "precio": 4650,
     "foto": "https://i.postimg.cc/Nfxp5HqR/26785cdb-6604-4b64-a8da-d4f12ff77c5f.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2544,10 +2593,11 @@
   {
     "id": 1786629963555,
     "nombre": "CARGADOR IBEK 25W CON CABLE TIPO C A C ",
-    "precio": 6900,
+    "precio": 7600,
     "foto": "https://i.postimg.cc/RCGx5cwB/9505ebd4-0a3d-4db1-82a3-42508bdb121e.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989537338
   },
   {
     "id": 1786631240916,
@@ -2560,7 +2610,7 @@
   {
     "id": 1786633534940,
     "nombre": "FUENTE DE ALIMENTACION UNIVERSAL 12V 3A",
-    "precio": 5400,
+    "precio": 5700,
     "foto": "https://i.postimg.cc/gk1fpdkV/96ec4945-21fd-42a9-8813-668a9f7a3786.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -2723,10 +2773,11 @@
   {
     "id": 1787527355269,
     "nombre": "CARGADOR CABEZAL PREMIUM 3.1 TIPO C 2 USB",
-    "precio": 3500,
+    "precio": 3650,
     "foto": "https://i.postimg.cc/c45mfWYc/e909f110-1f52-4705-b3d6-2db0b0492d5a.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989132181
   },
   {
     "id": 1787527437436,
@@ -2740,10 +2791,11 @@
   {
     "id": 1787684550919,
     "nombre": "CARGADOR CABEZAL V8 2.1 CON CABLE DESMONTABLE ",
-    "precio": 2100,
+    "precio": 2250,
     "foto": "https://i.postimg.cc/1369SvRw/IMG-1035.png",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989316922
   },
   {
     "id": 1788792593635,
@@ -2799,10 +2851,11 @@
   {
     "id": 1788793850069,
     "nombre": "CARGADOR PUXIDA DK 35 V8 3,1",
-    "precio": 4750,
+    "precio": 5250,
     "foto": "https://i.postimg.cc/2SDvVMMy/817a5c40-db39-4d9c-baa2-3455369e2081.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989814394
   },
   {
     "id": 1788794154062,
@@ -2816,10 +2869,11 @@
   {
     "id": 1788794243228,
     "nombre": "CARGADOR PUXIDA DK 35 TIPO C 3,1 ",
-    "precio": 5050,
+    "precio": 5500,
     "foto": "https://i.postimg.cc/vHjqkY4k/7caf38e2-4bcb-428a-805e-704ae6040250.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989792546
   },
   {
     "id": 1788794450341,
@@ -2849,10 +2903,11 @@
   {
     "id": 1788794929936,
     "nombre": "MOUSE INALAMBRICO AITECH 4 BOTONES AI 032 ",
-    "precio": 5200,
+    "precio": 5750,
     "foto": "https://i.postimg.cc/yYd6nPRc/ba067a74-be17-4c06-a67c-805e3db35807.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990652972
   },
   {
     "id": 1788795058686,
@@ -2900,10 +2955,11 @@
   {
     "id": 1788809951706,
     "nombre": "CARGADOR IBEK 2,6 TIPO C",
-    "precio": 2850,
+    "precio": 3150,
     "foto": "https://i.postimg.cc/LXdQ8fGL/245beadf-81b0-4697-a951-227525a2ec53.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989425626
   },
   {
     "id": 1788810077099,
@@ -3001,7 +3057,7 @@
   {
     "id": 1790603918145,
     "nombre": "ZAPATILLA 6 ENCHUFES + 3 USB + 1 TIPO C + CORTE CORRIENTE ",
-    "precio": 9500,
+    "precio": 10500,
     "foto": "https://i.postimg.cc/y8sWz2Yd/71ba96e1-3968-48f0-b52a-6fb63995ae9a.jpg",
     "categoria": "ELECTRICIDAD ",
     "suspendido": false,
@@ -3019,7 +3075,7 @@
   {
     "id": 1790604114109,
     "nombre": "SET DE DESTORNILLADOR PESADO DE GOLPE X 6 ",
-    "precio": 7850,
+    "precio": 8250,
     "foto": "https://i.postimg.cc/FKKRYcSf/25140497-786e-4d72-b70f-fa125d5f357b.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3062,18 +3118,20 @@
   {
     "id": 1790606569589,
     "nombre": "DESTORNILLADOR X 2 PIEZAS ",
-    "precio": 4100,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/LXP5BS8s/56d8427e-9c39-43c1-82ff-7a6c8c9ad9f7.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991940856
   },
   {
     "id": 1790606677354,
     "nombre": "CARGADOR KOSMO V8 2.75 AMP ",
-    "precio": 3400,
+    "precio": 3750,
     "foto": "https://i.postimg.cc/gjPJg7xL/28fa7ab5-f3ae-4604-997a-c5bd9ca43602.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989560697
   },
   {
     "id": 1790618187077,
@@ -3250,10 +3308,11 @@
   {
     "id": 1790954968243,
     "nombre": "CINTA METRICA DE 5 MTS. CON TRABA AUTOMATICA",
-    "precio": 2850,
+    "precio": 3150,
     "foto": "https://i.postimg.cc/qMDf4HbC/de154729-9cd1-461f-9d02-d62af3263a6d.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795991579521
   },
   {
     "id": 1793023232958,
@@ -3284,10 +3343,11 @@
   {
     "id": 1793023840848,
     "nombre": "CARGADOR I PHONE BATTERY PACK 20000 AMP.",
-    "precio": 18900,
+    "precio": 20800,
     "foto": "https://i.postimg.cc/kgvy3nzy/9cebe628-3bb4-40e2-b7c0-ce3a1ff293e4.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989404394
   },
   {
     "id": 1793024141046,
@@ -3310,10 +3370,11 @@
   {
     "id": 1793024625958,
     "nombre": "CARGADOR CABEZAL AUTO PRO 21 3,4 USB + TIPO C",
-    "precio": 4800,
+    "precio": 5200,
     "foto": "https://i.postimg.cc/qqr8ZSwc/c487fca2-a75d-4687-821a-73fcfd6f19c2.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795988893171
   },
   {
     "id": 1793024759637,
@@ -3384,10 +3445,11 @@
   {
     "id": 1793029069817,
     "nombre": "MARTILLO GALPONERO 2 EN 1 MANGO DE GOMA",
-    "precio": 6100,
+    "precio": 6950,
     "foto": "https://i.postimg.cc/Sxh2c3V6/88f0e910-9958-42e3-9699-89ae6e41c2b6.jpg",
     "categoria": "HERRAMIENTAS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795992944305
   },
   {
     "id": 1793029166750,
@@ -3522,10 +3584,11 @@
   {
     "id": 1793229839475,
     "nombre": "CARGADOR LEGATUS I PHONE 5 AMP.",
-    "precio": 4400,
+    "precio": 4750,
     "foto": "https://i.postimg.cc/vZJW1RS1/3c3675b4-a40f-4ebe-aa4a-60a6c24f5312.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989607025
   },
   {
     "id": 1793229913122,
@@ -3538,10 +3601,11 @@
   {
     "id": 1793229968985,
     "nombre": "CARGADOR PUXIDA 3,1 TIPO C",
-    "precio": 3750,
+    "precio": 4100,
     "foto": "https://i.postimg.cc/CMrnBTRS/5e3f4484-2217-4fb8-8779-316383d87ed6.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795989761426
   },
   {
     "id": 1793230166249,
@@ -3564,10 +3628,11 @@
   {
     "id": 1793230382968,
     "nombre": "MOUSE GAMER CON LUZ 6 BOTONES",
-    "precio": 7600,
+    "precio": 7950,
     "foto": "https://i.postimg.cc/B6r6psHC/fe8ecc93-9247-4f53-940a-118f9dd9489e.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795990612158
   },
   {
     "id": 1793230489857,
@@ -3597,7 +3662,7 @@
   {
     "id": 1793731596200,
     "nombre": "LINTERNA MULTIFUNCION USB RECARGABLE ",
-    "precio": 21600,
+    "precio": 22600,
     "foto": "https://i.postimg.cc/2yhLw7rd/ba47616e-b507-4969-b596-e31ca1bac756.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3615,7 +3680,7 @@
   {
     "id": 1793731743904,
     "nombre": "CONTROL NOGA PARA CONSOLAS Y PC ",
-    "precio": 7700,
+    "precio": 8200,
     "foto": "https://i.postimg.cc/KjDvjqmf/1ccc5df3-73b1-4bfb-a08c-492e2eaad78a.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false,
@@ -3624,7 +3689,7 @@
   {
     "id": 1794316357596,
     "nombre": "SOLDADOR 60W ",
-    "precio": 4900,
+    "precio": 5400,
     "foto": "https://i.postimg.cc/0yzsD02P/5b703510-9506-4217-811e-8436bbd8c9e9.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3669,7 +3734,7 @@
   {
     "id": 1794316827394,
     "nombre": "SET DE DESTORNILLADOR X 4 PCS + BUSCA POLO ",
-    "precio": 5750,
+    "precio": 6100,
     "foto": "https://i.postimg.cc/PrNcRrGp/c2a364de-855d-47be-8adf-c973990d458d.jpg",
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
@@ -3849,7 +3914,7 @@
   {
     "id": 1795098892263,
     "nombre": "CARGADOR FUENTE DE ALIMENTACION 5 V 2 AMP.",
-    "precio": 3200,
+    "precio": 3400,
     "foto": "https://i.postimg.cc/GpTwSMMT/1ddf0bdb-ad8e-497f-9385-d6a2a370da6b.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
