@@ -2,10 +2,11 @@
   {
     "id": 1,
     "nombre": "RECEPTOR BT PARA  AUTO",
-    "precio": 3100,
+    "precio": 3400,
     "foto": "https://i.postimg.cc/C5nDwTLf/cargadorauto.png",
     "categoria": "TECNOLOGIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006434348
   },
   {
     "id": 4,
@@ -169,7 +170,7 @@
   {
     "id": 47,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2166 3\"",
-    "precio": 7600,
+    "precio": 8000,
     "foto": "https://i.postimg.cc/9fVbJ69C/PARLAN.png",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -178,7 +179,7 @@
   {
     "id": 48,
     "nombre": "PARLANTE RUEDA BT INALAMBRICO CON LUZ GTS 1492",
-    "precio": 12000,
+    "precio": 12600,
     "foto": "https://i.postimg.cc/PrxjLL4j/PARLANTW-RUEDA.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -268,10 +269,11 @@
   {
     "id": 89,
     "nombre": "TAPON TERMO TIPO STANLEY",
-    "precio": 2200,
+    "precio": 2450,
     "foto": "https://i.postimg.cc/qB92s8np/Captura-de-pantalla-2025-09-11-171821.png",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006852348
   },
   {
     "id": 90,
@@ -312,7 +314,7 @@
   {
     "id": 108,
     "nombre": "ESPEJO LED USB REGULABLE LUZ FRIA REDONDO",
-    "precio": 6900,
+    "precio": 7300,
     "foto": "https://i.postimg.cc/CLFTh6M2/ESP-4205.jpg",
     "categoria": "TODO PARA MUJERES ",
     "suspendido": false,
@@ -321,7 +323,7 @@
   {
     "id": 109,
     "nombre": "CEPILLO SECADOR GIRATORIO CON CABLE DE 1000 W",
-    "precio": 15400,
+    "precio": 16200,
     "foto": "https://i.postimg.cc/qMKW8Sn5/OA-CP202.jpg",
     "categoria": "TODO PARA MUJERES ",
     "suspendido": false,
@@ -330,7 +332,7 @@
   {
     "id": 111,
     "nombre": "PERFILADOR DE CEJAS SET X 3",
-    "precio": 950,
+    "precio": 1100,
     "foto": "https://i.postimg.cc/TPvXdjzL/RA001.jpg",
     "categoria": "TODO PARA MUJERES ",
     "suspendido": false,
@@ -339,15 +341,16 @@
   {
     "id": 112,
     "nombre": "PIEDRA DEPILADORA MAGICA NATURAL",
-    "precio": 2300,
+    "precio": 2500,
     "foto": "https://i.postimg.cc/j5ZV4pLP/ER025.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007763554
   },
   {
     "id": 116,
     "nombre": "PLANCHITA DE PELO FLEQUILLO CHICA",
-    "precio": 3800,
+    "precio": 4000,
     "foto": "https://i.postimg.cc/sgTscGqv/SN-228.jpg",
     "categoria": "TODO PARA MUJERES ",
     "suspendido": false,
@@ -356,10 +359,11 @@
   {
     "id": 128,
     "nombre": "FUNDA SUMERGIBLE CELULAR",
-    "precio": 1350,
+    "precio": 1500,
     "foto": "https://i.postimg.cc/NMpkRX3J/FUNDA-SUMERGIBLE.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008218258
   },
   {
     "id": 130,
@@ -373,18 +377,20 @@
   {
     "id": 134,
     "nombre": "INFLADOR MULTIUSO METALIZADO",
-    "precio": 4350,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/RVB6h08N/INF-91006.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007162667
   },
   {
     "id": 135,
     "nombre": "BALANZA GRAMERA DE PRECISION 0.01-500G",
-    "precio": 5900,
+    "precio": 6300,
     "foto": "https://i.postimg.cc/BnscHD25/84dbcfe5-065c-4428-8998-feda9999bcef.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008139994
   },
   {
     "id": 139,
@@ -397,31 +403,34 @@
   {
     "id": 140,
     "nombre": "PILAS AAA  PAQUETES X 4 UNIDADES",
-    "precio": 850,
+    "precio": 950,
     "foto": "https://i.postimg.cc/3wdMKSRZ/EEL0140.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004591069
   },
   {
     "id": 141,
     "nombre": "PARAGUAS",
-    "precio": 4600,
+    "precio": 4950,
     "foto": "https://i.postimg.cc/BvpV1RYF/M-55.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008268411
   },
   {
     "id": 143,
     "nombre": "PILAS AA PAQUETES X 4 UNIDADES",
-    "precio": 850,
+    "precio": 950,
     "foto": "https://i.postimg.cc/Vs9hcQg8/OR-0155.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004578541
   },
   {
     "id": 146,
     "nombre": "PELOTA DE FUTBOL N°2 PERSONAJES",
-    "precio": 3900,
+    "precio": 4300,
     "foto": "https://i.postimg.cc/RV0QbyBH/pelota2.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -430,10 +439,11 @@
   {
     "id": 150,
     "nombre": "PELOTA DE GOMA COLORES",
-    "precio": 1000,
+    "precio": 1100,
     "foto": "https://i.postimg.cc/Wz0LRzr5/pelotagoma.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005331548
   },
   {
     "id": 160,
@@ -509,10 +519,11 @@
   {
     "id": 177,
     "nombre": "LUZ DE BICI X 2 PIEZAS",
-    "precio": 1900,
+    "precio": 2300,
     "foto": "https://i.postimg.cc/ZYfHfLXq/luz-bici.png",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007408195
   },
   {
     "id": 181,
@@ -669,39 +680,43 @@
   {
     "id": 209,
     "nombre": "TIJERA GRANDE DE 20 CM",
-    "precio": 1990,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/tC7yrfjw/TIJE.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004699206
   },
   {
     "id": 210,
     "nombre": "TIJERA MEDIANA DE 17 CM.",
-    "precio": 1350,
+    "precio": 1500,
     "foto": "https://i.postimg.cc/tC7yrfjw/TIJE.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004715092
   },
   {
     "id": 211,
     "nombre": "CALCULADORA KARUIDA KK 837B",
-    "precio": 4150,
+    "precio": 4400,
     "foto": "https://i.postimg.cc/3w1xMh0w/CALCU.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004501221
   },
   {
     "id": 212,
     "nombre": "CALCULADORA CHICA BLISTER COLORES",
-    "precio": 1950,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/3NXtm9tb/Whats-App-Image-2025-09-10-at-23-33-22.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004320878
   },
   {
     "id": 213,
     "nombre": "CALCULADORA CIENTIFICA 240 FUNCIONES",
-    "precio": 4800,
+    "precio": 5300,
     "foto": "https://i.postimg.cc/Y2gZtSqC/KK-88MS.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -710,7 +725,7 @@
   {
     "id": 214,
     "nombre": "CALCULADORA CIENTIFICA BLISTER",
-    "precio": 4800,
+    "precio": 5200,
     "foto": "https://i.postimg.cc/HkMQKNfy/KK-89MC.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -719,7 +734,7 @@
   {
     "id": 215,
     "nombre": "CALCULADORA KARUIDA DOBLE VISOR 12 DIGITOS CT 8122",
-    "precio": 8300,
+    "precio": 8800,
     "foto": "https://i.postimg.cc/gkXRX5cT/CT-8122-120.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -728,15 +743,16 @@
   {
     "id": 216,
     "nombre": "CALCULADORA KAWAII 12 DIGITOS",
-    "precio": 6100,
+    "precio": 6500,
     "foto": "https://i.postimg.cc/pVgThSny/KK-2280.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004515765
   },
   {
     "id": 224,
     "nombre": "REPETIDOR EXTENSOR DE WIFI",
-    "precio": 12900,
+    "precio": 13600,
     "foto": "https://i.postimg.cc/1z8KWZPd/0b606aac-1946-4c3e-9e53-cffa031e4aaa.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -745,18 +761,20 @@
   {
     "id": 235,
     "nombre": "TERMO ACERO TIPO STANLEY CON MANIJA 1.2L",
-    "precio": 19600,
+    "precio": 20700,
     "foto": "https://i.postimg.cc/hPzMsfV8/termoacero.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006589788
   },
   {
     "id": 244,
     "nombre": "BOTELLA TERMICA DEPORTIVA COLORES  DE 750 ML",
-    "precio": 13600,
+    "precio": 14900,
     "foto": "https://i.postimg.cc/0ycCHZVy/IMG-8125.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006717251
   },
   {
     "id": 249,
@@ -806,23 +824,25 @@
   {
     "id": 280,
     "nombre": "ESPEJO METAL + ZOOM DE 8\"",
-    "precio": 3500,
+    "precio": 3850,
     "foto": "https://i.postimg.cc/s2XBsSmD/espejo.png",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007658586
   },
   {
     "id": 290,
     "nombre": "SOPORTE FIJO TV 14-42 PLG",
-    "precio": 3600,
+    "precio": 3800,
     "foto": "https://i.postimg.cc/d0PqSyfD/soportetv24pul.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008316370
   },
   {
     "id": 291,
     "nombre": "SOPORTE TV REFORZADO BRAZO FLEXIBLE 14-55 PLG",
-    "precio": 13200,
+    "precio": 12900,
     "foto": "https://i.postimg.cc/3wMz5Yht/soportetv.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -903,18 +923,20 @@
   {
     "id": 320,
     "nombre": "CADENA LINGA  BICI/MOTO CON CODIGO",
-    "precio": 4950,
+    "precio": 5250,
     "foto": "https://i.postimg.cc/zvFQZcBK/CADENA.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006984611
   },
   {
     "id": 327,
     "nombre": "PARCHE BICI",
-    "precio": 1100,
+    "precio": 1200,
     "foto": "https://i.postimg.cc/QMw99HzD/parche.png",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007373698
   },
   {
     "id": 329,
@@ -946,34 +968,29 @@
   {
     "id": 342,
     "nombre": "LIMPIADOR DE BROCHAS",
-    "precio": 8400,
+    "precio": 8800,
     "foto": "https://i.postimg.cc/52DHdZTm/IMG-8032.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007686890
   },
   {
     "id": 343,
     "nombre": "ORGANIZADOR DE JOYAS CON ESPEJO",
-    "precio": 3300,
+    "precio": 3500,
     "foto": "https://i.postimg.cc/6QcLrmRL/IMG-8231.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007725362
   },
   {
     "id": 346,
     "nombre": "DEPILADORA PARA DAMAS USB RECARGABLE",
-    "precio": 7900,
+    "precio": 8400,
     "foto": "https://i.postimg.cc/NM2vhnhR/IMG-8036.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
-  },
-  {
-    "id": 347,
-    "nombre": "KIT DE MANICURE GRANDE",
-    "precio": 2500,
-    "foto": "https://i.postimg.cc/hGhHxYtY/IMG-8037.jpg",
-    "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007596443
   },
   {
     "id": 348,
@@ -989,7 +1006,7 @@
     "precio": 16500,
     "foto": "https://i.postimg.cc/mrxQNzLL/IMG-8039.jpg",
     "categoria": "TODO PARA HOMBRES",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 350,
@@ -1260,18 +1277,20 @@
   {
     "id": 404,
     "nombre": "CADENA CANDADO LINGA CON CODIGO",
-    "precio": 5450,
+    "precio": 5800,
     "foto": "https://i.postimg.cc/DyCtTfNf/IMG-8099.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006971163
   },
   {
     "id": 406,
     "nombre": "CADENA LINGA PARA BICI GRUESO",
-    "precio": 4300,
+    "precio": 4600,
     "foto": "https://i.postimg.cc/cLWyhkP6/IMG-8098.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007005802
   },
   {
     "id": 409,
@@ -1294,39 +1313,43 @@
   {
     "id": 411,
     "nombre": "CANDADO CON ALARMA BICI-MOTO",
-    "precio": 7950,
+    "precio": 8200,
     "foto": "https://i.postimg.cc/QtKhw9mj/IMG-8121.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007028139
   },
   {
     "id": 412,
     "nombre": "PISTOLA DE SILICONA GRANDE 40 W",
-    "precio": 4400,
+    "precio": 4850,
     "foto": "https://i.postimg.cc/RhmydNDF/cbe3e6cb-64fb-4822-9c41-237e2a7060ce.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004651181
   },
   {
     "id": 413,
     "nombre": "PISTOLA DE SILICONA CHICA 10 W",
-    "precio": 2600,
+    "precio": 2900,
     "foto": "https://i.postimg.cc/brvHqPGH/263784a7-b55f-448e-807d-c200f3830af1.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004610911
   },
   {
     "id": 414,
     "nombre": "PISTOLA DE SILICONA CHICA CANDELA 10 W",
-    "precio": 4400,
+    "precio": 4850,
     "foto": "https://i.postimg.cc/tTvntxT4/cf38c403-966f-4b1f-a887-b35697c89c16.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": true
+    "suspendido": true,
+    "fechaIngreso": 1796004626781
   },
   {
     "id": 415,
     "nombre": "PISTOLA DE SILICONA GRANDE CANDELA 40 W",
-    "precio": 5900,
+    "precio": 6500,
     "foto": "https://i.postimg.cc/gcwHtzPT/811d2e75-3a43-44a4-92e5-73ce3c20e26b.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -1371,18 +1394,20 @@
   {
     "id": 424,
     "nombre": "TAPON DE TERMO CON PICO",
-    "precio": 2100,
+    "precio": 2350,
     "foto": "https://i.postimg.cc/tJFgYSss/IMG-8132.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006820724
   },
   {
     "id": 425,
     "nombre": "TAPON DE TERMO MATERO",
-    "precio": 2050,
+    "precio": 2250,
     "foto": "https://i.postimg.cc/jdXsmJPq/IMG-8133.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006835811
   },
   {
     "id": 427,
@@ -1466,7 +1491,7 @@
   {
     "id": 446,
     "nombre": "LUZ LINTERNA PARA BICI",
-    "precio": 2400,
+    "precio": 2650,
     "foto": "https://i.postimg.cc/k5Y7j3rM/IMG-8157.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
     "suspendido": false,
@@ -1475,10 +1500,11 @@
   {
     "id": 449,
     "nombre": "CALCULADORA 8 DIGITOS KK 402",
-    "precio": 1800,
+    "precio": 2000,
     "foto": "https://i.postimg.cc/BbBSB84w/IMG-8161.jpg",
     "categoria": "LIBRERIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004305312
   },
   {
     "id": 457,
@@ -1597,10 +1623,11 @@
   {
     "id": 477,
     "nombre": "MINI FAN DINOSAURIO",
-    "precio": 5500,
+    "precio": 5800,
     "foto": "https://i.postimg.cc/qvVz4NGn/IMG-8182.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005112885
   },
   {
     "id": 480,
@@ -1622,7 +1649,7 @@
   {
     "id": 482,
     "nombre": "TENSIOMETRO",
-    "precio": 18500,
+    "precio": 19500,
     "foto": "https://i.postimg.cc/6qV5Q0cT/IMG-8189.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -1649,15 +1676,16 @@
   {
     "id": 489,
     "nombre": "SET DE PICOS PARA INFLADOR",
-    "precio": 1300,
+    "precio": 1450,
     "foto": "https://i.postimg.cc/NfypZzN9/IMG-8201.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007388378
   },
   {
     "id": 502,
     "nombre": "RADIO AM FM PANEL SOLAR + USB RECARGABLE KTF 2209",
-    "precio": 24600,
+    "precio": 25800,
     "foto": "https://i.postimg.cc/MZyz89vf/IMG-8220.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -1730,10 +1758,11 @@
   {
     "id": 521,
     "nombre": "SOPORTE AUTO MAGNETICO",
-    "precio": 5300,
+    "precio": 5600,
     "foto": "https://i.postimg.cc/RZXmJwGM/IMG-8250.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008281954
   },
   {
     "id": 526,
@@ -1755,7 +1784,7 @@
   {
     "id": 543,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2159",
-    "precio": 8900,
+    "precio": 9400,
     "foto": "https://i.postimg.cc/vByXM9B8/IMG-20260304-164257.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -1764,10 +1793,11 @@
   {
     "id": 1773689418257,
     "nombre": "PLANCHA DE PELO DE 45 W",
-    "precio": 10800,
+    "precio": 11400,
     "foto": "https://i.postimg.cc/5tdc3fnt/IMG-20260316-162430.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007835058
   },
   {
     "id": 1774984430027,
@@ -1807,7 +1837,7 @@
   {
     "id": 1774985225294,
     "nombre": "CONSOLA 400 EN 1",
-    "precio": 14900,
+    "precio": 15700,
     "foto": "https://i.postimg.cc/bvrBQ0q2/cdf07ea6-be45-4fab-b6ca-6ae8540d320c.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -1825,10 +1855,11 @@
   {
     "id": 1774985488355,
     "nombre": "CARTA DE UNO",
-    "precio": 1800,
+    "precio": 2000,
     "foto": "https://i.postimg.cc/N0G5bMnj/66077605-1d4b-440f-b72c-78eed76e5a59.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004897413
   },
   {
     "id": 1775836551816,
@@ -1895,7 +1926,7 @@
   {
     "id": 1776437052853,
     "nombre": "RADIO VINTAGE BT/FM/MP3 RECARGABLE GTS 1959",
-    "precio": 9700,
+    "precio": 9900,
     "foto": "https://i.postimg.cc/fbsNPkNj/129303cf-6b6e-4fbb-9b6e-388c9546a9e6.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -1913,18 +1944,20 @@
   {
     "id": 1777038984991,
     "nombre": "PICO TERMO MATERO ",
-    "precio": 2850,
+    "precio": 2950,
     "foto": "https://i.postimg.cc/021c7ysw/932dc23b-83f9-4bc6-8991-e5341421ad4d.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006804667
   },
   {
     "id": 1777039167326,
     "nombre": "COMPRESOR INFLADOR DE AUTO ",
-    "precio": 33600,
+    "precio": 34900,
     "foto": "https://i.postimg.cc/cL47cK5r/efec27eb-38ea-4d50-84fe-13807609f238.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008202122
   },
   {
     "id": 1777039519573,
@@ -2013,18 +2046,20 @@
   {
     "id": 1779819649562,
     "nombre": "CAMARA IP FIJA EXTERIOR CON WIFI ",
-    "precio": 31500,
+    "precio": 33000,
     "foto": "https://i.postimg.cc/J4PFNVzK/f3497798-2705-4653-b57b-9d2e2fbf5fbb.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008159762
   },
   {
     "id": 1779820061450,
     "nombre": "PELOTA DE VOLEY ",
-    "precio": 7500,
+    "precio": 7800,
     "foto": "https://i.postimg.cc/MKPsc79N/ba33f383-bd34-4909-9006-415afc598bd3.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005411893
   },
   {
     "id": 1779820403650,
@@ -2091,10 +2126,11 @@
   {
     "id": 1779835230356,
     "nombre": "BALANZA GRAMERA ",
-    "precio": 7600,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/Yq0j1PKC/c4a2fbb9-61f3-4461-873b-43ce278377c0.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008124235
   },
   {
     "id": 1779835327348,
@@ -2160,7 +2196,7 @@
   {
     "id": 1781186579653,
     "nombre": "CALCULADORA KARUDIA 12 DIGITOS KK-2100",
-    "precio": 6200,
+    "precio": 6500,
     "foto": "https://i.postimg.cc/fWdK2Mmz/443e399e-38e3-4591-9ea8-d644a4e59e72.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -2257,7 +2293,7 @@
   {
     "id": 1782417026963,
     "nombre": "ABROCHADORA ",
-    "precio": 3750,
+    "precio": 4150,
     "foto": "https://i.postimg.cc/YS0mp7kB/3293b307-162a-4d22-9e73-473427aab92a.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -2274,10 +2310,11 @@
   {
     "id": 1782423445188,
     "nombre": "CARTAS ESPAÑOLAS ",
-    "precio": 1500,
+    "precio": 1700,
     "foto": "https://i.postimg.cc/nL3tp82x/download.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004934829
   },
   {
     "id": 1782516254095,
@@ -2340,10 +2377,11 @@
   {
     "id": 1783475540039,
     "nombre": "KIT DE REPARACION PARA BICI ",
-    "precio": 2300,
+    "precio": 2500,
     "foto": "https://i.postimg.cc/tJ9MyPJ9/6104b929-cef0-4064-97b8-e0dcdf7d0dc6.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007254195
   },
   {
     "id": 1783475595288,
@@ -2357,7 +2395,7 @@
   {
     "id": 1784746009797,
     "nombre": "PARLANTE BT INALAMBRICO POP ART 3 PLG ",
-    "precio": 8950,
+    "precio": 9400,
     "foto": "https://i.postimg.cc/5tNfrRTT/0fef2119-cdb7-43ff-8f3e-86974139383d.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2383,7 +2421,7 @@
   {
     "id": 1785767152171,
     "nombre": "CALCULADORA KARUDIA 12 DIGITOS KK-8835B",
-    "precio": 4950,
+    "precio": 5250,
     "foto": "https://i.postimg.cc/9fR5xg5j/fdb25b42-9e28-4fb0-a1f6-cc72128b6ae7.jpg",
     "categoria": "LIBRERIA",
     "suspendido": false,
@@ -2499,7 +2537,7 @@
   {
     "id": 1786028659460,
     "nombre": "CORTADORA DE PELO USB RECARGLE DE METAL",
-    "precio": 5900,
+    "precio": 6300,
     "foto": "https://i.postimg.cc/HsM9ZbBt/a5061dac-2fe9-44f5-a241-c40f86ca6ce2.jpg",
     "categoria": "TODO PARA HOMBRES",
     "suspendido": false,
@@ -2508,26 +2546,29 @@
   {
     "id": 1786028784820,
     "nombre": "PELOTA DE FUTBOL N° 5 RIVER - BOCA",
-    "precio": 8450,
+    "precio": 8800,
     "foto": "https://i.postimg.cc/XvwJkmvR/de574ee8-5929-454d-87c7-73be713b66f2.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005372077
   },
   {
     "id": 1786028891092,
     "nombre": "PELOTA DE BASKET BALL N° 7",
-    "precio": 8900,
+    "precio": 9400,
     "foto": "https://i.postimg.cc/Zn042MTK/d19a5081-9aa9-4116-a850-1a4c481a696e.jpg",
     "categoria": "NIÑOS",
-    "suspendido": true
+    "suspendido": true,
+    "fechaIngreso": 1796005351316
   },
   {
     "id": 1786029026455,
     "nombre": "SET BROCHAS DE MAQUILLAJES X 11 PIEZAS ",
-    "precio": 7800,
+    "precio": 8200,
     "foto": "https://i.postimg.cc/KvMyTL4X/449b2618-0c7d-429c-a291-d3ad6d93946c.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007988642
   },
   {
     "id": 1786029117128,
@@ -2640,7 +2681,7 @@
   {
     "id": 1786804755885,
     "nombre": "PARLANTE BT INALAMBRICO 6,5\" CON MICROFONO GTS - 2138",
-    "precio": 32300,
+    "precio": 33900,
     "foto": "https://i.postimg.cc/GhXffzM2/ee33fe8c-b4ad-456f-aa69-305e628fbcef.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2658,7 +2699,7 @@
   {
     "id": 1786805834820,
     "nombre": "PARLANTE BT INALAMBRICO CON LINTERNA GTS - 2068",
-    "precio": 11500,
+    "precio": 12100,
     "foto": "https://i.postimg.cc/FzyZ0bKw/e8a07be4-30a6-49f5-9e3f-57c7b221e310.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2667,7 +2708,7 @@
   {
     "id": 1786806109356,
     "nombre": "PARLANTE BT INALAMBRICO GTS - 1835",
-    "precio": 7300,
+    "precio": 7700,
     "foto": "https://i.postimg.cc/kgb5sjCW/8b344374-f8cf-41a1-a7ad-bd8d1820078b.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2676,7 +2717,7 @@
   {
     "id": 1786806194764,
     "nombre": "PARLANTE BT INALAMBRICO CON MICROFONO GTS - 2265",
-    "precio": 11400,
+    "precio": 12000,
     "foto": "https://i.postimg.cc/25xr9MKq/098e3b66-b7a6-44e0-b8bc-d5a032104f1b.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2685,7 +2726,7 @@
   {
     "id": 1786806357132,
     "nombre": "MICROFONO COMUN CON CABLE FICHA 6,5 MM",
-    "precio": 3600,
+    "precio": 3900,
     "foto": "https://i.postimg.cc/vH9BLqbh/b98e3582-577e-4f45-9944-ab3173d1bd58.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2694,18 +2735,20 @@
   {
     "id": 1786806546484,
     "nombre": "BOTELLA DE ACERO DE 750 ML",
-    "precio": 7950,
+    "precio": 8400,
     "foto": "https://i.postimg.cc/jSLMF7k0/356324ef-3071-4fd4-8adf-d3689b1e59de.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006645715
   },
   {
     "id": 1786806665540,
     "nombre": "TERMO BALA DE 1 LT ",
-    "precio": 13500,
+    "precio": 14200,
     "foto": "https://i.postimg.cc/J4t3rW3j/6cd7fac6-2434-49e1-870d-27d4c6c92b44.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006874979
   },
   {
     "id": 1786806745779,
@@ -2736,7 +2779,7 @@
   {
     "id": 1787308504249,
     "nombre": "RELOJ SMART WATCHULTRA 9 BIG CON 7 MALLAS TH7-3",
-    "precio": 16500,
+    "precio": 17500,
     "foto": "https://i.postimg.cc/m2vsqF9x/ec34bcbc-ae42-44ae-95a0-1d0f99ab159e.jpg",
     "categoria": "RELOJES",
     "suspendido": false,
@@ -2745,10 +2788,11 @@
   {
     "id": 1787308613424,
     "nombre": "INFLADOR DE METAL DE PIE LARGO",
-    "precio": 9400,
+    "precio": 9900,
     "foto": "https://i.postimg.cc/zDR5kjLc/73ba9db2-eebe-4827-b374-b093a77d5ef0.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007216523
   },
   {
     "id": 1787526738464,
@@ -2762,15 +2806,16 @@
   {
     "id": 1787526943503,
     "nombre": "MICROFONO CORBATERO PARA CELULAR",
-    "precio": 6750,
+    "precio": 7500,
     "foto": "https://i.postimg.cc/Vsg4Lnkn/51da9d3b-036f-49aa-87d4-9fbbd5ec24b2.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006402461
   },
   {
     "id": 1787527094229,
     "nombre": "RADIO BLUETOOTH AM FM RECARGABLE + PANEL SOLAR KTF-1668",
-    "precio": 23600,
+    "precio": 24800,
     "foto": "https://i.postimg.cc/G3KzhGmz/108c2890-d3c3-4e52-af86-21dc59bba9bb.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2815,23 +2860,25 @@
   {
     "id": 1788792593635,
     "nombre": "POXIPOL 10 MINUTOS 108 GR/ 70 ML.",
-    "precio": 6800,
+    "precio": 5900,
     "foto": "https://i.postimg.cc/g2wmWTS8/c04647a3-8e11-42d2-9148-571292126a94.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008253250
   },
   {
     "id": 1788792675317,
     "nombre": "LA GOTITA 2 ML",
-    "precio": 2200,
+    "precio": 1900,
     "foto": "https://i.postimg.cc/ZK2XrKHF/fb6324d5-f9ba-46af-ad27-8c138e581abf.jpg",
     "categoria": "VARIOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796008234034
   },
   {
     "id": 1788792881333,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2423",
-    "precio": 7500,
+    "precio": 7900,
     "foto": "https://i.postimg.cc/qRqGb2Mz/28502733-f646-4366-bc56-8618ae6a7a2e.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2840,7 +2887,7 @@
   {
     "id": 1788792995001,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2485",
-    "precio": 6500,
+    "precio": 6850,
     "foto": "https://i.postimg.cc/YqCm1t0G/0f61035c-4061-45c2-a77d-cee867337f26.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2875,7 +2922,7 @@
   {
     "id": 1788794154062,
     "nombre": "RADIO PARLANTE BT INALAMBRICO KTF 1448 CON LINTERNA",
-    "precio": 21700,
+    "precio": 22800,
     "foto": "https://i.postimg.cc/KYKZFvfb/61c2133b-1060-495a-9004-d9ea83702ee0.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -2980,7 +3027,7 @@
   {
     "id": 1788810077099,
     "nombre": "RADIO PARLANTE BT INALAMBRICO CON PANEL SOLAR KTF 1472",
-    "precio": 15400,
+    "precio": 16200,
     "foto": "https://i.postimg.cc/2ykw1xGd/030e851e-4e98-4957-97dc-64f128a3e9b0.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3034,10 +3081,11 @@
   {
     "id": 1790602446776,
     "nombre": "CARTAS DE DOS ",
-    "precio": 1800,
+    "precio": 2000,
     "foto": "https://i.postimg.cc/y8zc3JfT/e3b2194a-201c-40f2-a2bf-3faf3a00213e.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004908997
   },
   {
     "id": 1790602697003,
@@ -3051,10 +3099,11 @@
   {
     "id": 1790602969746,
     "nombre": "BOTELLA TERMICA DEPORTIVA COLORES 500ML ",
-    "precio": 11500,
+    "precio": 12700,
     "foto": "https://i.postimg.cc/HWRQHvXZ/29c34a18-f864-488b-a536-9b20999e7640.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006736011
   },
   {
     "id": 1790603311955,
@@ -3166,10 +3215,11 @@
   {
     "id": 1790947096511,
     "nombre": "INFLADOR DE PIE DOBLE ",
-    "precio": 9800,
+    "precio": 10300,
     "foto": "https://i.postimg.cc/hjST2T14/df6bbe97-e6be-4a0e-a3c2-d02235f2f9a4.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007188603
   },
   {
     "id": 1790947189896,
@@ -3209,39 +3259,43 @@
   {
     "id": 1790947893311,
     "nombre": "PARADA JUEGO DE MESA BASTA",
-    "precio": 13900,
+    "precio": 14600,
     "foto": "https://i.postimg.cc/MTS2NKnY/ddb6b842-81bf-4ad2-af70-c5a06a141ff2.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005097125
   },
   {
     "id": 1790947959509,
     "nombre": "JUEGO DE MESA BASTA STOP 2.0 ",
-    "precio": 14900,
+    "precio": 15700,
     "foto": "https://i.postimg.cc/N0RZ6qd9/e5513800-124a-450d-aae5-495404c47919.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005000125
   },
   {
     "id": 1790949448714,
     "nombre": "JUEGO DE MESA BASTA STOP 3.0 ",
-    "precio": 15700,
+    "precio": 16500,
     "foto": "https://i.postimg.cc/xC7cDmSn/246a1b40-aa1e-4f48-a8e6-6b2279401730.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005024612
   },
   {
     "id": 1790949538856,
     "nombre": "JUEGO DE MESA VASOS APILABLES",
-    "precio": 12100,
+    "precio": 12600,
     "foto": "https://i.postimg.cc/gc8hRYFr/20892be5-755e-4dcc-984f-87abead1a15b.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005051773
   },
   {
     "id": 1790949796239,
     "nombre": "VASO TERMICO TAPA  ANTIDERRAME 1 LT. CON MANIJA Y SORBETE",
-    "precio": 14200,
+    "precio": 14900,
     "foto": "https://i.postimg.cc/tg6qf4zr/57f3a7bc-4652-4f4a-bbd8-d1f3b4129b0e.jpg",
     "categoria": "TERMOS Y VASOS",
     "suspendido": false,
@@ -3250,7 +3304,7 @@
   {
     "id": 1790950162957,
     "nombre": "CORTA PELO 5 W 800 MAH VINTAGE ",
-    "precio": 10200,
+    "precio": 10700,
     "foto": "https://i.postimg.cc/SQHh0hJ6/0f80d955-9b08-4dbf-bd8b-9c4b4f9e4ae6.jpg",
     "categoria": "TODO PARA HOMBRES",
     "suspendido": false,
@@ -3259,10 +3313,11 @@
   {
     "id": 1790950283342,
     "nombre": "CORTA BARBA OM 3 EN 1 USB RECARGABLE ",
-    "precio": 17500,
+    "precio": 18400,
     "foto": "https://i.postimg.cc/YSDP16FR/97f24541-6ca7-49b2-b883-ccdb500a03f3.jpg",
     "categoria": "TODO PARA HOMBRES",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007466252
   },
   {
     "id": 1790950469847,
@@ -3393,15 +3448,16 @@
   {
     "id": 1793024759637,
     "nombre": "KIT DE REPARACION DE CUBIERTAS ",
-    "precio": 2500,
+    "precio": 2650,
     "foto": "https://i.postimg.cc/nrdCYPPn/09c3e943-23ec-43aa-b5c7-afe463906f81.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007241059
   },
   {
     "id": 1793025053479,
     "nombre": "PARLANTE BT INALAMBRICO MINI GTS 2486",
-    "precio": 9800,
+    "precio": 10300,
     "foto": "https://i.postimg.cc/brFw22Zs/15cbd0ac-c3c8-4edd-bcb6-dc847dfb8150.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3419,10 +3475,11 @@
   {
     "id": 1793025474913,
     "nombre": "PISTOLA MASAJEADORA ",
-    "precio": 15500,
+    "precio": 16300,
     "foto": "https://i.postimg.cc/Kj5s9nPK/d4b8b876-794e-4e60-9ed5-bc8e0656b9ed.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007937643
   },
   {
     "id": 1793025934805,
@@ -3436,10 +3493,11 @@
   {
     "id": 1793027274788,
     "nombre": "VASO TERMICO DE 900 ML CON SORBETE",
-    "precio": 14850,
+    "precio": 15600,
     "foto": "https://i.postimg.cc/FzPwry7P/47ad10d3-5b76-4b75-b4d6-bd1be4eebef6.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006923003
   },
   {
     "id": 1793027929164,
@@ -3453,10 +3511,11 @@
   {
     "id": 1793028714843,
     "nombre": "ORGANIZADOR DE COSMETICOS NECESER ",
-    "precio": 6700,
+    "precio": 7100,
     "foto": "https://i.postimg.cc/1RqLbjcm/90c1bc3d-5a34-4925-a142-dd7b6b8191c0.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007710882
   },
   {
     "id": 1793029069817,
@@ -3470,34 +3529,38 @@
   {
     "id": 1793029166750,
     "nombre": "CARTAS DE POKER ",
-    "precio": 1500,
+    "precio": 1700,
     "foto": "https://i.postimg.cc/G28hWxzf/854b6bd6-b71c-4c73-a48e-6cad4eb1e57f.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796004922797
   },
   {
     "id": 1793030348935,
     "nombre": "PLANCHA DE PELO OSR DE CERAMICA 220 V 45 W",
-    "precio": 11700,
+    "precio": 12300,
     "foto": "https://i.postimg.cc/yNJybw43/28b6b23b-595c-498e-81ee-976700ab2180.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007958397
   },
   {
     "id": 1793031674690,
     "nombre": "BOTELLA PLASTICA 800 ML SISTEMA PLUSH DE APERTURA",
-    "precio": 12800,
+    "precio": 13500,
     "foto": "https://i.postimg.cc/J0tTRtSJ/88792f49-fcca-4ab8-92bb-016f87cc629d.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006668619
   },
   {
     "id": 1793031754425,
     "nombre": "BOTELLA PLASTICA DE 1000 ML SISTEMA PLUSH DE APERTURA CON MANIJA",
-    "precio": 11500,
+    "precio": 12600,
     "foto": "https://i.postimg.cc/MGMVZVpP/2080d37a-badd-4715-94b7-ca410a23efec.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006689780
   },
   {
     "id": 1793052676448,
@@ -3528,18 +3591,20 @@
   {
     "id": 1793102161026,
     "nombre": "VASO TAZA TERMICO DE 450 ML",
-    "precio": 8750,
+    "precio": 9300,
     "foto": "https://i.postimg.cc/J4Yq68YL/4af38178-7d48-4c3b-b541-009db047e098.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006894620
   },
   {
     "id": 1793102259502,
     "nombre": "ESPEJO LED A PILA USB RECARGABLE RECTANGULAR",
-    "precio": 10600,
+    "precio": 11200,
     "foto": "https://i.postimg.cc/3JjyNFpB/2d08f85e-3b50-47bd-96e7-cb0bc8ea071b.jpg",
     "categoria": "TODO PARA MUJERES ",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796007620778
   },
   {
     "id": 1793102363950,
@@ -3553,7 +3618,7 @@
   {
     "id": 1793120371632,
     "nombre": "PARLANTE BT INALAMBRICO GTS 1389 4\"",
-    "precio": 10700,
+    "precio": 11300,
     "foto": "https://i.postimg.cc/YSQkwpmf/bbaa0c62-c152-43df-9b97-a2b168033a34.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3562,34 +3627,38 @@
   {
     "id": 1793228332222,
     "nombre": "SQUEEZE ANTIESTRES HELADO",
-    "precio": 5100,
+    "precio": 5400,
     "foto": "https://i.postimg.cc/nhYW2k85/84650067-7964-4443-af11-c9342ede29bb.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005304781
   },
   {
     "id": 1793228445378,
     "nombre": "SPINNER PELOTA ",
-    "precio": 4400,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/0Q6ZTG3k/1f6ed09e-4fc8-4fb3-b787-ff8e828395c0.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005164980
   },
   {
     "id": 1793228701427,
     "nombre": "SQUEEZE ANTIESTRES DONUNTS",
-    "precio": 5100,
+    "precio": 5300,
     "foto": "https://i.postimg.cc/htfJbC7f/ec40170b-fe05-4ea3-a94b-6d6321fce5f2.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005224204
   },
   {
     "id": 1793228943185,
     "nombre": "SQUEEZE ANTIESTRES BUTTER/MANTECA",
-    "precio": 8500,
+    "precio": 8600,
     "foto": "https://i.postimg.cc/ncsZ3NTg/d2ced4d7-4639-48b2-8349-367e8e15aabe.jpg",
     "categoria": "NIÑOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796005198476
   },
   {
     "id": 1793229839475,
@@ -3603,10 +3672,11 @@
   {
     "id": 1793229913122,
     "nombre": "MICROFONO CORBATERO K9 EXTRA TECH",
-    "precio": 6500,
+    "precio": 7400,
     "foto": "https://i.postimg.cc/W4mJhdk7/95805aa3-4b18-44e4-a7df-758ecef28794.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006417340
   },
   {
     "id": 1793229968985,
@@ -3647,18 +3717,20 @@
   {
     "id": 1793230489857,
     "nombre": "TRANSMISOR BT PARA AUTOS",
-    "precio": 6300,
+    "precio": 6600,
     "foto": "https://i.postimg.cc/bJtYsMMB/498b4766-0ea6-4a6b-9ebf-e8840939d4fa.jpg",
     "categoria": "TECNOLOGIA",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006476419
   },
   {
     "id": 1793230778704,
     "nombre": "BOTELLA  PLASTICAS DE 1000 ML SISTEMA PLUSH DE APERTURA ",
-    "precio": 10300,
+    "precio": 11300,
     "foto": "https://i.postimg.cc/q7KWnTJw/5fb0279a-756b-4ea6-a73a-f432e7a42ee6.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1796006517356
   },
   {
     "id": 1793731366780,
@@ -3708,7 +3780,7 @@
   {
     "id": 1794316402401,
     "nombre": "CARTAS POKER CAJA PLASTICA ",
-    "precio": 1900,
+    "precio": 2100,
     "foto": "https://i.postimg.cc/nzGbpdTv/c88078aa-7555-4548-bcf4-460b18ac230f.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -3735,7 +3807,7 @@
   {
     "id": 1794316720102,
     "nombre": "CORTADORA DE PELO USB RECARGABLE  CRT-110023",
-    "precio": 5050,
+    "precio": 5450,
     "foto": "https://i.postimg.cc/1X7d3bFz/09c3c100-6521-4b2c-bf36-6336fd03a6b6.jpg",
     "categoria": "TODO PARA HOMBRES",
     "suspendido": false,
@@ -3753,7 +3825,7 @@
   {
     "id": 1794317567054,
     "nombre": "SQUEEZE ANTIESTRES FRUTAS",
-    "precio": 4900,
+    "precio": 5200,
     "foto": "https://i.postimg.cc/SsnX2M2H/17ccd4d6-44ed-4adf-a91a-5d0770fd0680.jpg",
     "categoria": "NIÑOS",
     "suspendido": false,
@@ -3771,7 +3843,7 @@
   {
     "id": 1795092869829,
     "nombre": "PARLANTE KARAOKE DE RADIO BTS 1956",
-    "precio": 31900,
+    "precio": 33500,
     "foto": "https://i.postimg.cc/zGM3ggs4/db18a8f1-5a46-4356-8bfd-c2658d00e8cb.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3789,7 +3861,7 @@
   {
     "id": 1795093412947,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2151",
-    "precio": 16500,
+    "precio": 17400,
     "foto": "https://i.postimg.cc/d3ycghHj/c42a8164-ca49-4c55-982e-9efee66a9ed2.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3798,7 +3870,7 @@
   {
     "id": 1795093469320,
     "nombre": "PARLANTE BT INALAMBRICO GTS 1468",
-    "precio": 6800,
+    "precio": 7200,
     "foto": "https://i.postimg.cc/MKtJNJtY/450d89a9-4ff9-4a40-94b1-d1e8f8f06235.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3816,7 +3888,7 @@
   {
     "id": 1795093940081,
     "nombre": "CORTA PELO USB RECARGABLE 110020",
-    "precio": 5100,
+    "precio": 5500,
     "foto": "https://i.postimg.cc/597mRPLz/4ef8df09-1e5b-4a40-8187-05a0d61f0115.jpg",
     "categoria": "TODO PARA HOMBRES",
     "suspendido": false,
@@ -3834,7 +3906,7 @@
   {
     "id": 1795094411362,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2066",
-    "precio": 20200,
+    "precio": 21200,
     "foto": "https://i.postimg.cc/nzdWFBwb/acf0cbce-43bb-463b-889e-7cf85bd0a089.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3843,7 +3915,7 @@
   {
     "id": 1795094603081,
     "nombre": "PARLANTE BT INALAMBRICO 4 X 2 CON LUZ GTS 2163",
-    "precio": 17500,
+    "precio": 18400,
     "foto": "https://i.postimg.cc/MG34x1FF/6dd57cb3-f9d2-486d-a8eb-9e05fc1e7e8e.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3852,7 +3924,7 @@
   {
     "id": 1795095000603,
     "nombre": "SOPORTE CELULAR AUTO FLEXIBLE",
-    "precio": 2400,
+    "precio": 2600,
     "foto": "https://i.postimg.cc/NMJQ3y6M/190a8ca3-429b-4ea6-ae0d-0d2edf9d9b4c.jpg",
     "categoria": "VARIOS",
     "suspendido": false,
@@ -3861,7 +3933,7 @@
   {
     "id": 1795095197529,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2083",
-    "precio": 13500,
+    "precio": 14200,
     "foto": "https://i.postimg.cc/kgqXtdgM/862a1176-8a2a-4486-acfd-470a5c20ccb4.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3870,7 +3942,7 @@
   {
     "id": 1795095274241,
     "nombre": "PARLANTE BT INALAMBRICO GTS 2265",
-    "precio": 11400,
+    "precio": 11950,
     "foto": "https://i.postimg.cc/KYKX19Lf/20b20b22-6001-47dc-a35a-b49ce897f895.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3879,7 +3951,7 @@
   {
     "id": 1795095377676,
     "nombre": "PARLANTE BT INALAMBRICO PANEL SOLAR Y LINTERNA KTS 2031",
-    "precio": 10800,
+    "precio": 11400,
     "foto": "https://i.postimg.cc/gjmBH4XX/d97d74cd-4d6a-4b4d-a667-1fa9b217082c.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3888,7 +3960,7 @@
   {
     "id": 1795095512809,
     "nombre": "RADIO PARLANTE TF/USB CARGA SOLAR KTF 2417",
-    "precio": 20900,
+    "precio": 21900,
     "foto": "https://i.postimg.cc/9MVB60Wg/36fa7469-90c5-4584-9fd4-23b6ecd34ba0.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3897,7 +3969,7 @@
   {
     "id": 1795095641672,
     "nombre": "CAMARA GOPRO DEPORTIVA D 600",
-    "precio": 22900,
+    "precio": 23900,
     "foto": "https://i.postimg.cc/bvPbJ5Kt/0ec0d5ca-6b32-42ff-95f0-2390b406a56b.jpg",
     "categoria": "TECNOLOGIA",
     "suspendido": false,
@@ -3915,7 +3987,7 @@
   {
     "id": 1795098763761,
     "nombre": "MICROFONO CON CABLE NOGA",
-    "precio": 4800,
+    "precio": 5300,
     "foto": "https://i.postimg.cc/xdXnVjdd/b78cdb2a-c7ad-4158-bf19-4e16dcb349e9.jpg",
     "categoria": "PARLANTES",
     "suspendido": false,
@@ -3929,14 +4001,5 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1795098892263
-  },
-  {
-    "id": 1795103505152,
-    "nombre": "RADIO VINTAGE BT INALAMBRICA GTS 1959",
-    "precio": 9400,
-    "foto": "https://i.postimg.cc/jjW9xZJn/7cf7bfa3-40c7-4019-84fc-0ce41764d8e9.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1795103505153
   }
 ]
