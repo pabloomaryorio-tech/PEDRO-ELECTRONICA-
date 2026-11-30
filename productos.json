@@ -4001,5 +4001,50 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1795098892263
+  },
+  {
+    "id": 1796066117587,
+    "nombre": "LINTERNA MINERA 3 LED MULTIFUNCION USB RECARGABLE",
+    "precio": 11650,
+    "foto": "https://i.postimg.cc/pd3fnH8y/b914e590-dee7-48a0-a2e2-d42d80c8e2ab.jpg",
+    "categoria": "ILUMINACION",
+    "suspendido": false,
+    "fechaIngreso": 1796066117587
+  },
+  {
+    "id": 1796066268293,
+    "nombre": "PARLANTE BT INALAMBRICO REDONDO RGB GTS 2092",
+    "precio": 10300,
+    "foto": "https://i.postimg.cc/MZmBzRsT/70dad003-78ac-4cf1-9dec-91473c3020a3.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1796066268294
+  },
+  {
+    "id": 1796066347013,
+    "nombre": "SOPORTE TV FIJO DE 26\" A 63\" ",
+    "precio": 4950,
+    "foto": "https://i.postimg.cc/HsPVLtbd/46215169-3e78-463d-8c10-7650a0f8db6f.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1796066347013
+  },
+  {
+    "id": 1796066593182,
+    "nombre": "PARLANTE BT INALAMBRICO RESISTENTE AL AGUA KTS 2119 ",
+    "precio": 7100,
+    "foto": "https://i.postimg.cc/0yYR4kk4/de80c300-5dd5-416f-a5bb-c9e01e851b63.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1796066593182
+  },
+  {
+    "id": 1796067141157,
+    "nombre": "DISPENSER DE AGUA INTELIGENTE ",
+    "precio": 14900,
+    "foto": "https://i.postimg.cc/nhg2qBfF/e58de4d1-f60b-4782-9752-8f6641b9d610.jpg",
+    "categoria": "HOGAR",
+    "suspendido": false,
+    "fechaIngreso": 1796067141158
   }
 ]
