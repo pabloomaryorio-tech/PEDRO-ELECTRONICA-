@@ -196,7 +196,7 @@
   {
     "id": 67,
     "nombre": "CUCHILLO AFILADOR 3 EN 1",
-    "precio": 2600,
+    "precio": 2950,
     "foto": "https://i.postimg.cc/XYrxjVwv/Whats-App-Image-2025-09-10-at-23-33-21-2.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -205,7 +205,7 @@
   {
     "id": 68,
     "nombre": "ANAFE PORTATIL DE CAMPING K-202",
-    "precio": 9600,
+    "precio": 9950,
     "foto": "https://i.postimg.cc/28TbMwKw/ZT-202.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -232,18 +232,20 @@
   {
     "id": 78,
     "nombre": "ENCENDEDOR CHISPERO RECARGABLE USB",
-    "precio": 5200,
+    "precio": 5500,
     "foto": "https://i.postimg.cc/hPvPtwhj/JL-897-2.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995499050
   },
   {
     "id": 80,
     "nombre": "PAVA ELECTRICA CON CORTE MATE 2.0 LT",
-    "precio": 21500,
+    "precio": 22500,
     "foto": "https://i.postimg.cc/WpBHb8K6/STJC150.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995909419
   },
   {
     "id": 85,
@@ -257,10 +259,11 @@
   {
     "id": 86,
     "nombre": "SET DE DUCHA DE MANO",
-    "precio": 4800,
+    "precio": 5100,
     "foto": "https://i.postimg.cc/rsbfGrrX/SH-60.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995157009
   },
   {
     "id": 89,
@@ -273,7 +276,7 @@
   {
     "id": 90,
     "nombre": "TERMOMETRO DIGITAL BEBE",
-    "precio": 2400,
+    "precio": 2650,
     "foto": "https://i.postimg.cc/BnMTKt03/Captura-de-pantalla-2025-09-11-174820.png",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -282,10 +285,11 @@
   {
     "id": 92,
     "nombre": "TIMBRE INALAMBRICO",
-    "precio": 6500,
+    "precio": 6850,
     "foto": "https://i.postimg.cc/x8pQmKtH/Captura-de-pantalla-2025-09-11-175409.png",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997149208
   },
   {
     "id": 94,
@@ -360,10 +364,11 @@
   {
     "id": 130,
     "nombre": "MAGICLIK",
-    "precio": 2800,
+    "precio": 3100,
     "foto": "https://i.postimg.cc/43KzzrNn/MAGICLIK.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995721011
   },
   {
     "id": 134,
@@ -433,26 +438,29 @@
   {
     "id": 160,
     "nombre": "LINTERNA MINI CAMUFLADA USB RECARGABLE",
-    "precio": 3900,
+    "precio": 4100,
     "foto": "https://i.postimg.cc/yxVqghXs/LINTERNAESTUCHE.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998258345
   },
   {
     "id": 162,
     "nombre": "LINTERNA 9 LED GOMA",
-    "precio": 1900,
+    "precio": 1950,
     "foto": "https://i.postimg.cc/Fz0dP4wM/linternagoma.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997971219
   },
   {
     "id": 163,
     "nombre": "LINTERNA 9 LED METAL",
-    "precio": 1300,
+    "precio": 1450,
     "foto": "https://i.postimg.cc/bvYxss4g/minilinterna.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997986772
   },
   {
     "id": 164,
@@ -474,7 +482,7 @@
   {
     "id": 169,
     "nombre": "LAMPARA CAMPING SOLAR RECARGABLE",
-    "precio": 7900,
+    "precio": 8250,
     "foto": "https://i.postimg.cc/rFPBgdkp/B005.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -483,18 +491,20 @@
   {
     "id": 170,
     "nombre": "LUZ DE EMERGENCIA 60 LED USB RECARGABLE",
-    "precio": 13900,
+    "precio": 14900,
     "foto": "https://i.postimg.cc/ZqSr20z7/LUZ-EMERGENCIA-60LED.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998306707
   },
   {
     "id": 173,
     "nombre": "VELADOR LUNA Y ESTRELLA",
-    "precio": 7700,
+    "precio": 8100,
     "foto": "https://i.postimg.cc/1t2Xs7Qx/LED-83011.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998449197
   },
   {
     "id": 177,
@@ -857,10 +867,11 @@
   {
     "id": 305,
     "nombre": "LUZ PLACARD SET X 3 LUCES A PILA",
-    "precio": 7900,
+    "precio": 8100,
     "foto": "https://i.postimg.cc/ydJccg9P/setplacadluz.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997262210
   },
   {
     "id": 309,
@@ -874,10 +885,11 @@
   {
     "id": 313,
     "nombre": "BATIDORA DE CAFE RECARGABLE",
-    "precio": 7600,
+    "precio": 7950,
     "foto": "https://i.postimg.cc/wBncWQ68/Btidora.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994860805
   },
   {
     "id": 318,
@@ -1383,7 +1395,7 @@
   {
     "id": 429,
     "nombre": "LINTERNA LISA USB RECARCABLE + ZOOM",
-    "precio": 3500,
+    "precio": 3700,
     "foto": "https://i.postimg.cc/7ZzdTF93/IMG-8149.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -1392,23 +1404,25 @@
   {
     "id": 430,
     "nombre": "LINTERNA LED USB RECARGABLE S 65",
-    "precio": 5950,
+    "precio": 6600,
     "foto": "https://i.postimg.cc/ryYPZVYr/IMG-8148.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998126904
   },
   {
     "id": 432,
     "nombre": "LINTERNA MINERA HIGH POWER",
-    "precio": 3500,
+    "precio": 3650,
     "foto": "https://i.postimg.cc/Nj8btBb6/IMG-8159.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997646540
   },
   {
     "id": 433,
     "nombre": "MINI LINTERNA USB RECARGABLE",
-    "precio": 2300,
+    "precio": 2400,
     "foto": "https://i.postimg.cc/HWJqg8Mv/IMG-8155.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -1426,26 +1440,20 @@
   {
     "id": 436,
     "nombre": "LINTERNA FAROL CAMPING SOLAR + USB RECARGABLE",
-    "precio": 7850,
+    "precio": 8250,
     "foto": "https://i.postimg.cc/63ZfHK7n/IMG-8139.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998093102
   },
   {
     "id": 440,
     "nombre": "LAMPARA ENCENDIDO CON SENSOR DE MOVIMIENTO + PANEL SOLAR BK100",
-    "precio": 5100,
+    "precio": 5500,
     "foto": "https://i.postimg.cc/LXv8FYZ2/IMG-8142.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
-  },
-  {
-    "id": 442,
-    "nombre": "PUNTERO LASER PROFESIONAL",
-    "precio": 5600,
-    "foto": "https://i.postimg.cc/PfRdbkW6/IMG-8151.jpg",
-    "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997404453
   },
   {
     "id": 444,
@@ -1491,15 +1499,16 @@
   {
     "id": 459,
     "nombre": "VELADOR CAPYBARA  83066",
-    "precio": 7200,
+    "precio": 7600,
     "foto": "https://i.postimg.cc/RF3Hq75F/IMG-8137.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998429804
   },
   {
     "id": 465,
     "nombre": "BOMBA DISPENSER CON LUZ",
-    "precio": 5750,
+    "precio": 6100,
     "foto": "https://i.postimg.cc/T3G7MSVH/4e529e53-49c2-4252-ad5b-da4b2deb0bf4.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1525,47 +1534,52 @@
   {
     "id": 468,
     "nombre": "SACA CORCHO DE METAL",
-    "precio": 3600,
+    "precio": 3950,
     "foto": "https://i.postimg.cc/cLbkvNrD/IMG-8179.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996059497
   },
   {
     "id": 470,
     "nombre": "SET DE UTENSILLOS DE COCINA SILICONA 19 PIEZAS",
-    "precio": 42200,
+    "precio": 35900,
     "foto": "https://i.postimg.cc/C5gQwHdJ/IMG-8187.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997053212
   },
   {
     "id": 471,
     "nombre": "ABRELATAS",
-    "precio": 2700,
+    "precio": 2850,
     "foto": "https://i.postimg.cc/HsMh6Dm9/18dcc93e-8678-475c-a725-f3c1c859111d.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994195625
   },
   {
     "id": 472,
     "nombre": "CUCHILLA DE 17,5 CM",
-    "precio": 2700,
+    "precio": 2950,
     "foto": "https://i.postimg.cc/gJDv6vgz/IMG-8203.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995410756
   },
   {
     "id": 474,
     "nombre": "COLADOR 10 CM DE DIAMETRO",
-    "precio": 1550,
+    "precio": 1650,
     "foto": "https://i.postimg.cc/9Q7ZB3Ln/IMG-8206.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994986853
   },
   {
     "id": 475,
     "nombre": "TENDER DE ROPA VERTICAL DE 3 NIVELES",
-    "precio": 31000,
+    "precio": 32500,
     "foto": "https://i.postimg.cc/442ck4Mn/IMG-8180.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1574,7 +1588,7 @@
   {
     "id": 476,
     "nombre": "SET DE DUCHAS MONOCOMANDO",
-    "precio": 31500,
+    "precio": 33000,
     "foto": "https://i.postimg.cc/RFsWBGPN/IMG-8181.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1599,7 +1613,7 @@
   {
     "id": 481,
     "nombre": "ANAFE ELECTRICO 1 HORNALLA",
-    "precio": 16900,
+    "precio": 17800,
     "foto": "https://i.postimg.cc/qBKNYcsd/IMG-8188.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1617,18 +1631,20 @@
   {
     "id": 484,
     "nombre": "CONTROL REMOTO UNIVERSAL SMART TV",
-    "precio": 4450,
+    "precio": 4700,
     "foto": "https://i.postimg.cc/J0QM8h7F/IMG-8191.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995366697
   },
   {
     "id": 485,
     "nombre": "CONTROL REMOTO UNIVERSAL TV COMUN",
-    "precio": 3300,
+    "precio": 3500,
     "foto": "https://i.postimg.cc/L82gjqZh/IMG-8192.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995387131
   },
   {
     "id": 489,
@@ -1756,7 +1772,7 @@
   {
     "id": 1774984430027,
     "nombre": "PEINE PARA PIOJOS",
-    "precio": 1150,
+    "precio": 1250,
     "foto": "https://i.postimg.cc/GtxCZ3Wf/1e629727-d0a8-46fd-b35c-96f7f20c8599.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1800,7 +1816,7 @@
   {
     "id": 1774985425956,
     "nombre": "SARTEN MULTIFUNCIONAL PIEDRA VOLCANICA",
-    "precio": 15950,
+    "precio": 16800,
     "foto": "https://i.postimg.cc/jq3Cct6c/22e115c3-c66c-475c-af49-014886dadaf2.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1817,10 +1833,11 @@
   {
     "id": 1775836551816,
     "nombre": "SET DE SACA CORCHO ",
-    "precio": 13200,
+    "precio": 13800,
     "foto": "https://i.postimg.cc/wvGtN5tN/f9792a70-67c0-4dd1-8fe1-2c793daea12e.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996980033
   },
   {
     "id": 1775836622645,
@@ -1842,7 +1859,7 @@
   {
     "id": 1775837309021,
     "nombre": "LINTERNA MINERA RECARGABLE ",
-    "precio": 4200,
+    "precio": 4500,
     "foto": "https://i.postimg.cc/FKXw9wDk/0200ed32-8312-4cf6-80e3-6d49176d549a.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -1887,7 +1904,7 @@
   {
     "id": 1776437753234,
     "nombre": "PISTOLA MASAJEADORA ",
-    "precio": 15750,
+    "precio": 16500,
     "foto": "https://i.postimg.cc/m2qM7Wss/5069a8d2-0651-4157-98d8-4b41709b2da1.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -1912,10 +1929,11 @@
   {
     "id": 1777039519573,
     "nombre": "NEBULIZADOR ADULTO NIÑO RECARGABLE Y A PILAS ",
-    "precio": 14500,
+    "precio": 13500,
     "foto": "https://i.postimg.cc/bvnZ0p8f/41da3265-05e3-425d-8473-f36d0019eda2.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994644129
   },
   {
     "id": 1777558792560,
@@ -2011,7 +2029,7 @@
   {
     "id": 1779820403650,
     "nombre": "BATIDORA ELECTRICA  7 VELOCIDADES ",
-    "precio": 17700,
+    "precio": 18500,
     "foto": "https://i.postimg.cc/5tMk1xPK/ab5bafc7-8dac-4609-a4a9-5b63a3130bab.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -2099,7 +2117,7 @@
   {
     "id": 1781185864416,
     "nombre": "JUEGO SET DE POKER COMPLETO ",
-    "precio": 17600,
+    "precio": 18500,
     "foto": "https://i.postimg.cc/SRYKmZLt/a9fbf8f8-df16-42db-abe8-2db027b71a5b.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -2116,10 +2134,11 @@
   {
     "id": 1781186083773,
     "nombre": "LINTERNA DE CAMPING + PANEL SOLAR NY-98008",
-    "precio": 7100,
+    "precio": 7500,
     "foto": "https://i.postimg.cc/y8HrXkGZ/1d03a6f0-8dc7-4ef1-917a-bba48839b749.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998058685
   },
   {
     "id": 1781186151140,
@@ -2203,10 +2222,11 @@
   {
     "id": 1782416519876,
     "nombre": "DESTAPADOR GRANDE ",
-    "precio": 2000,
+    "precio": 2200,
     "foto": "https://i.postimg.cc/nzs71Jwj/764fad18-8264-40ce-8c02-1b75ff5cd232.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995478831
   },
   {
     "id": 1782416889315,
@@ -2328,10 +2348,11 @@
   {
     "id": 1783475595288,
     "nombre": "RELOJ DESPERTADOR DIGITAL MULTIFUNCION ",
-    "precio": 4900,
+    "precio": 5200,
     "foto": "https://i.postimg.cc/vHkttfsJ/4bbf61db-4d2f-4e24-baf4-d534d8fc1ff4.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996041074
   },
   {
     "id": 1784746009797,
@@ -2380,7 +2401,7 @@
   {
     "id": 1785767456841,
     "nombre": "LAMPARA DE ESCRITORIO T-308",
-    "precio": 7900,
+    "precio": 8300,
     "foto": "https://i.postimg.cc/XJfPhTs9/a61bee94-1443-419b-a630-27a515a1a3cc.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2389,27 +2410,20 @@
   {
     "id": 1785767795013,
     "nombre": "LUZ LED PARA AUTO USB ",
-    "precio": 1100,
+    "precio": 1500,
     "foto": "https://i.postimg.cc/vmgFP2F8/32a92593-f0fd-4877-ac0c-9a494efd4df9.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998319433
   },
   {
     "id": 1785767945529,
     "nombre": "PELA PAPA METAL ",
-    "precio": 1200,
+    "precio": 1350,
     "foto": "https://i.postimg.cc/pdhb0cbW/9b6d6a30-9308-4d62-be75-5397d4e499a1.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
-  },
-  {
-    "id": 1785769539307,
-    "nombre": "CANILLA PARA COCINA ",
-    "precio": 18500,
-    "foto": "https://i.postimg.cc/MpctjCJy/c5909aab-5b67-4c98-943c-a6c96ed908da.jpg",
-    "categoria": "HOGAR",
     "suspendido": false,
-    "fechaIngreso": 1793718615939
+    "fechaIngreso": 1795995948028
   },
   {
     "id": 1785769572615,
@@ -2518,34 +2532,29 @@
   {
     "id": 1786029117128,
     "nombre": "KIT ASADOR DE ACERO X 3 PIEZAS ",
-    "precio": 13850,
+    "precio": 14600,
     "foto": "https://i.postimg.cc/vmqQhyy6/f278cd8d-ccac-407e-a352-6ce40521bf63.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
-  },
-  {
-    "id": 1786029200421,
-    "nombre": "VASO DOBLE VIDRIO DE 150 ML",
-    "precio": 3200,
-    "foto": "https://i.postimg.cc/g24dcpnr/efcb090f-3e3f-4256-b70d-f005c719305e.jpg",
-    "categoria": "HOGAR",
-    "suspendido": true
+    "suspendido": false,
+    "fechaIngreso": 1795995689792
   },
   {
     "id": 1786029382346,
     "nombre": "BATIDORA MINI PIMER 500 W",
-    "precio": 22500,
+    "precio": 23500,
     "foto": "https://i.postimg.cc/BbJMnr8s/c09482cc-bc8f-4248-bfd3-bc7e56624e03.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994481149
   },
   {
     "id": 1786029487006,
     "nombre": "REFLECTOR LED CON PANEL SOLAR RECARGABLE Y SENSOR DE MOVIMIENTO ",
-    "precio": 4700,
+    "precio": 4900,
     "foto": "https://i.postimg.cc/5yPqN6dG/57b89dec-7801-448f-a45c-2b4f310baa49.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997722509
   },
   {
     "id": 1786450274083,
@@ -2559,10 +2568,11 @@
   {
     "id": 1786628822298,
     "nombre": "LINTERNA MINI 3 LED USB RECARGABLE ",
-    "precio": 2450,
+    "precio": 2700,
     "foto": "https://i.postimg.cc/vZHhVVK1/cabe6d16-56c4-49f7-bb8a-ef15fb3b829a.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998236505
   },
   {
     "id": 1786629024582,
@@ -2576,15 +2586,16 @@
   {
     "id": 1786629577882,
     "nombre": "LINTERNA USB RECARGABLE BLISTER ",
-    "precio": 3800,
+    "precio": 4200,
     "foto": "https://i.postimg.cc/d3wrKMP8/a3ddcee8-35df-4fd4-aab9-7918c83a5f50.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998278369
   },
   {
     "id": 1786629867383,
     "nombre": "LINTERNA 7 LED USB RECARGABLE  LY-825",
-    "precio": 5600,
+    "precio": 5900,
     "foto": "https://i.postimg.cc/0yhqXPD6/e49e2e0c-c8a6-4927-96e9-a661f4441f80.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2602,10 +2613,11 @@
   {
     "id": 1786631240916,
     "nombre": "TERMOMETRO DE COCINA ",
-    "precio": 2600,
+    "precio": 2850,
     "foto": "https://i.postimg.cc/RFJ741DJ/shopping.webp",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997109878
   },
   {
     "id": 1786633534940,
@@ -2619,10 +2631,11 @@
   {
     "id": 1786804506441,
     "nombre": "PURIFICADOR DE AGUA ",
-    "precio": 7600,
+    "precio": 7950,
     "foto": "https://i.postimg.cc/MHPnChMq/19a7c90c-531c-41fd-993d-fe8795ab8bf3.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996009238
   },
   {
     "id": 1786804755885,
@@ -2636,10 +2649,11 @@
   {
     "id": 1786805668084,
     "nombre": "SET DE CHUCHILLOS X 6",
-    "precio": 5550,
+    "precio": 5950,
     "foto": "https://i.postimg.cc/1R81D8sn/0de2795d-8142-4135-ba4d-0dfa41e25142.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996804700
   },
   {
     "id": 1786805834820,
@@ -2713,10 +2727,11 @@
   {
     "id": 1787258550054,
     "nombre": "CUCHILLO DE ACERO DE 22,5 CM",
-    "precio": 2200,
+    "precio": 2450,
     "foto": "https://i.postimg.cc/dVRpdMpb/e359eaa8-74d8-4330-97e1-c310fc80ab58.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995463591
   },
   {
     "id": 1787308504249,
@@ -2738,7 +2753,7 @@
   {
     "id": 1787526738464,
     "nombre": "SET DE TAPPER HERMETICO DE VIDRIO X 3 CON TAPA MADERA",
-    "precio": 22500,
+    "precio": 23500,
     "foto": "https://i.postimg.cc/gk33qm2t/4ca744fd-8bae-4270-a37b-5234e362a592.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -2782,7 +2797,7 @@
   {
     "id": 1787527437436,
     "nombre": "MINI SET DE COCINA X 6 PZS ",
-    "precio": 5300,
+    "precio": 5600,
     "foto": "https://i.postimg.cc/sgQJcL94/ef535a2a-3c96-49a1-b8fd-acc51d9841d5.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -2947,10 +2962,11 @@
   {
     "id": 1788809778674,
     "nombre": "CONTROL DE AIRE ACONDICIONADO ",
-    "precio": 3900,
+    "precio": 4200,
     "foto": "https://i.postimg.cc/vZbQcxFz/21730528-0783-4a0b-bc40-85372f26ba25.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995260686
   },
   {
     "id": 1788809951706,
@@ -2973,15 +2989,16 @@
   {
     "id": 1788810235664,
     "nombre": "LINTERNA LASER 3 EN 1 ",
-    "precio": 1300,
+    "precio": 1450,
     "foto": "https://i.postimg.cc/fbQY3KWG/3cd69425-a830-426c-b882-3cd102011b8d.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795998107510
   },
   {
     "id": 1788810859731,
     "nombre": "TIRAS LED RGB DE 28 X 35 DE 5 MTS.",
-    "precio": 6600,
+    "precio": 6950,
     "foto": "https://i.postimg.cc/TYRdPWXk/725a952a-186b-46fb-a3ab-5bb545150041.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -2999,27 +3016,20 @@
   {
     "id": 1788811267521,
     "nombre": "CARTEL LUMINICO ABIERTO",
-    "precio": 14500,
+    "precio": 14900,
     "foto": "https://i.postimg.cc/pTTQxdLK/3f63b293-993b-43b2-908d-6fd1844d65d3.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997811887
   },
   {
     "id": 1788811432353,
     "nombre": "TIRAS LED RGB DE 50 X 50 X 5 MTS",
-    "precio": 9950,
+    "precio": 10600,
     "foto": "https://i.postimg.cc/GhkXXH89/15c5ab5b-e566-43c9-9c1a-50e86c696b0b.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
     "fechaIngreso": 1793719867314
-  },
-  {
-    "id": 1790602377174,
-    "nombre": "REFLECTOR PARA PARED CON PANEL SOLAR Y SENSOR DE MOVIMIENTO + CONTROL REMOTO ",
-    "precio": 8100,
-    "foto": "https://i.postimg.cc/bwHbxzWf/cbc17ad3-34ef-410a-bb89-259e0f094af1.jpg",
-    "categoria": "ILUMINACION",
-    "suspendido": true
   },
   {
     "id": 1790602446776,
@@ -3049,10 +3059,11 @@
   {
     "id": 1790603311955,
     "nombre": "SET DE CUCHILLAS X 4 CHUCHILLAS + PELA PAPA + TIJERA  JEAN CARTIER ",
-    "precio": 17250,
+    "precio": 17950,
     "foto": "https://i.postimg.cc/V6Njs37b/5a5d4521-1142-4de6-9005-71b422ac3b13.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996833996
   },
   {
     "id": 1790603918145,
@@ -3084,10 +3095,11 @@
   {
     "id": 1790604230476,
     "nombre": "SET DE CHUCHILLAS X 3 JEAN CARTIER ",
-    "precio": 8800,
+    "precio": 9200,
     "foto": "https://i.postimg.cc/43F3VdvB/17ca35ff-fb0f-474d-b1ea-4bbdc0c6064d.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795996781372
   },
   {
     "id": 1790606249058,
@@ -3170,7 +3182,7 @@
   {
     "id": 1790947361598,
     "nombre": "PAVA ELECTRICA CORTE AUTOMATICO 2.0 LTS",
-    "precio": 17500,
+    "precio": 17950,
     "foto": "https://i.postimg.cc/SsvRcMZd/514881ee-bcf2-4bcc-861c-82756be11ff8.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -3179,7 +3191,7 @@
   {
     "id": 1790947495264,
     "nombre": "LINTERNA COB LUZ DE TRABAJO ",
-    "precio": 8250,
+    "precio": 8700,
     "foto": "https://i.postimg.cc/zvTL5fj7/1f8f8b25-3cbb-48d2-aa04-718dbd93c4c4.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3188,10 +3200,11 @@
   {
     "id": 1790947660312,
     "nombre": "VELADOR LAMPARA BROCHE PINZA ",
-    "precio": 8200,
+    "precio": 8600,
     "foto": "https://i.postimg.cc/wMk60RFy/c30a1540-da25-4667-af0c-b19cbce89ad9.jpg",
     "categoria": "ILUMINACION",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795997341092
   },
   {
     "id": 1790947893311,
@@ -3335,10 +3348,11 @@
   {
     "id": 1793023689666,
     "nombre": "ALARMA CON SENSOR PARA VENTANAS Y PUERTAS",
-    "precio": 2600,
+    "precio": 2750,
     "foto": "https://i.postimg.cc/vH8jSNcC/c1a97153-9093-404c-825e-8dd6637793eb.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994213782
   },
   {
     "id": 1793023840848,
@@ -3361,7 +3375,7 @@
   {
     "id": 1793024399669,
     "nombre": "ASPIRADORA PORTATIL 3 EN 1 USB RECARGABLE CASA Y AUTO",
-    "precio": 6800,
+    "precio": 7200,
     "foto": "https://i.postimg.cc/G2770cBx/8ed34db7-69cf-4c74-96c7-5b5f99d4e66d.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
@@ -3413,10 +3427,11 @@
   {
     "id": 1793025934805,
     "nombre": "JERINGA GASTRONOMICA",
-    "precio": 4200,
+    "precio": 4400,
     "foto": "https://i.postimg.cc/vB4V2M57/c6b42927-43a3-46a3-b8fd-ea8343893202.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995515714
   },
   {
     "id": 1793027274788,
@@ -3429,10 +3444,11 @@
   {
     "id": 1793027929164,
     "nombre": "MANDOLINA PICADORA DE VERDURAS X 16 PIEZAS ",
-    "precio": 13200,
+    "precio": 13900,
     "foto": "https://i.postimg.cc/kG0S0Z7Q/68310549-b838-4343-825f-24e47529673f.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994770048
   },
   {
     "id": 1793028714843,
@@ -3486,10 +3502,11 @@
   {
     "id": 1793052676448,
     "nombre": "BALANZA PERSONAL 180 KG ",
-    "precio": 11200,
+    "precio": 11800,
     "foto": "https://i.postimg.cc/HnjhB180/89523de3-61ef-4eaf-8b4e-7cadc482fbbf.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795994839564
   },
   {
     "id": 1793052819916,
@@ -3502,10 +3519,11 @@
   {
     "id": 1793052887433,
     "nombre": "COLADOR 12 CM DE DIAMETRO ",
-    "precio": 1700,
+    "precio": 1850,
     "foto": "https://i.postimg.cc/ZKtQ62K8/50be0d3b-812e-4acd-a875-23c34e48c845.jpg",
     "categoria": "HOGAR",
-    "suspendido": false
+    "suspendido": false,
+    "fechaIngreso": 1795995003686
   },
   {
     "id": 1793102161026,
@@ -3556,14 +3574,6 @@
     "foto": "https://i.postimg.cc/0Q6ZTG3k/1f6ed09e-4fc8-4fb3-b787-ff8e828395c0.jpg",
     "categoria": "NIÑOS",
     "suspendido": false
-  },
-  {
-    "id": 1793228627531,
-    "nombre": "LUZ NAVIDAD RGB 120 BOLITAS 30 MTS. ",
-    "precio": 21500,
-    "foto": "https://i.postimg.cc/L8NTh0FL/02505704-e5ce-4706-9c10-0c3ea3600ed0.jpg",
-    "categoria": "ILUMINACION",
-    "suspendido": true
   },
   {
     "id": 1793228701427,
@@ -3653,7 +3663,7 @@
   {
     "id": 1793731366780,
     "nombre": "LINTERNA MINERA CON SENSOR ",
-    "precio": 5000,
+    "precio": 5250,
     "foto": "https://i.postimg.cc/ZqbrFGGW/ff190759-ea08-442b-88bb-c54bc6572bda.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3751,8 +3761,8 @@
   },
   {
     "id": 1794317744049,
-    "nombre": "MINI LINTERNA DE EMERGENCIA USB RECARGABLE ",
-    "precio": 3850,
+    "nombre": "MINI LINTERNA DE EMERGENCIA USB RECARGABLE + LASER",
+    "precio": 4100,
     "foto": "https://i.postimg.cc/jjgwSX5M/37dedf42-30c1-4af2-a905-5ceb2cc94b05.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3797,7 +3807,7 @@
   {
     "id": 1795093616211,
     "nombre": "LINTERNA USB RECARGABLE LED BUSCA HUELLAS ",
-    "precio": 20500,
+    "precio": 21300,
     "foto": "https://i.postimg.cc/NjVSvsXG/bb861b3c-7fd7-43f2-8d1d-6205a2df437b.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3815,7 +3825,7 @@
   {
     "id": 1795094039857,
     "nombre": "PUNTERO LASER EN BLISTER",
-    "precio": 5200,
+    "precio": 5600,
     "foto": "https://i.postimg.cc/Fs0xG0bw/c54da9c2-9da4-427e-8f4a-876dab2d856e.jpg",
     "categoria": "ILUMINACION",
     "suspendido": false,
@@ -3896,7 +3906,7 @@
   {
     "id": 1795095726752,
     "nombre": "MASAJEADOR CEFALICO ELECTRICO PORTATIL",
-    "precio": 12800,
+    "precio": 13500,
     "foto": "https://i.postimg.cc/sXvpdhk1/8463ee27-0045-48de-b8b0-b46de6b8d41e.jpg",
     "categoria": "HOGAR",
     "suspendido": false,
