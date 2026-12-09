@@ -519,7 +519,7 @@
   {
     "id": 177,
     "nombre": "LUZ DE BICI X 2 PIEZAS",
-    "precio": 2300,
+    "precio": 2600,
     "foto": "https://i.postimg.cc/ZYfHfLXq/luz-bici.png",
     "categoria": "TODO PARA BICI Y MOTOS ",
     "suspendido": false,
@@ -1827,14 +1827,6 @@
     "fechaIngreso": 1795990249225
   },
   {
-    "id": 1774985106642,
-    "nombre": "MATE LISTO 750 ML ",
-    "precio": 19500,
-    "foto": "https://i.postimg.cc/Zq51wtxz/99be78ff-748f-4870-b5b6-09e7a0a6c403.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false
-  },
-  {
     "id": 1774985225294,
     "nombre": "CONSOLA 400 EN 1",
     "precio": 15700,
@@ -2331,7 +2323,7 @@
     "precio": 4750,
     "foto": "https://i.postimg.cc/NGZf0fmV/60be9a43-7816-4b18-90fa-d75b6182e401.jpg",
     "categoria": "COMPUTACION",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795990632357
   },
   {
@@ -2506,15 +2498,6 @@
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
     "fechaIngreso": 1795991894825
-  },
-  {
-    "id": 1785873671133,
-    "nombre": "MOUSE INALAMBRICO AITECH AI-202",
-    "precio": 4100,
-    "foto": "https://i.postimg.cc/JnfwRPMT/ef28fd29-56c0-49fb-b950-706ab8acfe4e.jpg",
-    "categoria": "COMPUTACION",
-    "suspendido": false,
-    "fechaIngreso": 1795990676149
   },
   {
     "id": 1785873807418,
@@ -3448,7 +3431,7 @@
   {
     "id": 1793024759637,
     "nombre": "KIT DE REPARACION DE CUBIERTAS ",
-    "precio": 2650,
+    "precio": 2850,
     "foto": "https://i.postimg.cc/nrdCYPPn/09c3e943-23ec-43aa-b5c7-afe463906f81.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
     "suspendido": false,
@@ -3587,15 +3570,6 @@
     "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1795995003686
-  },
-  {
-    "id": 1793102161026,
-    "nombre": "VASO TAZA TERMICO DE 450 ML",
-    "precio": 9300,
-    "foto": "https://i.postimg.cc/J4Yq68YL/4af38178-7d48-4c3b-b541-009db047e098.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
-    "fechaIngreso": 1796006894620
   },
   {
     "id": 1793102259502,
@@ -4046,5 +4020,77 @@
     "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1796067141158
+  },
+  {
+    "id": 1796843421948,
+    "nombre": "PARLANTE BT INALAMBRICO MINI PORTATIL KTS 2226",
+    "precio": 9400,
+    "foto": "https://i.postimg.cc/76kYZZzz/c5ecec12-faa3-4af3-86bd-ae902ee3583f.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1796843421949
+  },
+  {
+    "id": 1796843574979,
+    "nombre": "TRANSMISOR BT INALAMBRICO CAR G98",
+    "precio": 5700,
+    "foto": "https://i.postimg.cc/GmDCT1dM/4b90b521-8e99-4131-a990-7584394cf22d.jpg",
+    "categoria": "TECNOLOGIA",
+    "suspendido": false,
+    "fechaIngreso": 1796843574979
+  },
+  {
+    "id": 1796843679446,
+    "nombre": "AURICULAR VINCHA BT PRO MAX P9",
+    "precio": 8200,
+    "foto": "https://i.postimg.cc/qqNYf8Rp/97e6db87-3200-49a9-8efc-9186971bb881.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1796843679447
+  },
+  {
+    "id": 1796843777503,
+    "nombre": "PARLANTE BT INALAMBRICO PORTATIL GTS 2498",
+    "precio": 9300,
+    "foto": "https://i.postimg.cc/rpnXvyJW/fe812061-f92b-4f7d-bb8d-8e7058b5859a.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1796843777503
+  },
+  {
+    "id": 1796843877303,
+    "nombre": "MOUSE INALAMBRICO BLISTER ",
+    "precio": 5400,
+    "foto": "https://i.postimg.cc/mgLnBfhg/53cde133-9f66-4a24-9b69-cad749bf1ad3.jpg",
+    "categoria": "COMPUTACION",
+    "suspendido": false,
+    "fechaIngreso": 1796843877303
+  },
+  {
+    "id": 1796844082466,
+    "nombre": "PELOTA N°5 MUNDIAL REPLICA ORIGINAL EXELENTE CALIDAD  ",
+    "precio": 21900,
+    "foto": "https://i.postimg.cc/zBZSDK0J/d9f7db21-a6c7-4073-83be-1cca3b7d2e5e.jpg",
+    "categoria": "NIÑOS",
+    "suspendido": false,
+    "fechaIngreso": 1796844082466
+  },
+  {
+    "id": 1796844203783,
+    "nombre": "CABLE USB A I PHONE SOUL 3,1 SILICONA SOFT",
+    "precio": 3150,
+    "foto": "https://i.postimg.cc/Gp0svrYQ/d0cad057-a228-433d-858d-810a5d9f2778.jpg",
+    "categoria": "CABLES CELULAR ",
+    "suspendido": false,
+    "fechaIngreso": 1796844203783
+  },
+  {
+    "id": 1796844271455,
+    "nombre": "CABLE USB A MICRO 3,1 SOUL SILICONA SOFT ",
+    "precio": 2900,
+    "foto": "https://i.postimg.cc/SsSRGKxB/d2ca0a65-eb3c-4275-be69-c6c8a513fc25.jpg",
+    "categoria": "CABLES CELULAR ",
+    "suspendido": false,
+    "fechaIngreso": 1796844271455
   }
 ]
