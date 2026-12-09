@@ -49,7 +49,7 @@
     "precio": 3500,
     "foto": "https://i.postimg.cc/zGfFFRHP/TMCC607.jpg",
     "categoria": "CARGADORES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795989195906
   },
   {
@@ -292,15 +292,6 @@
     "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1795997149208
-  },
-  {
-    "id": 94,
-    "nombre": "AURICULAR BT INALAMBRICO JK-607",
-    "precio": 9400,
-    "foto": "https://i.postimg.cc/Mp9BPwPx/AURIKK607.jpg",
-    "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": true,
-    "fechaIngreso": 1795880096266
   },
   {
     "id": 100,
@@ -863,7 +854,7 @@
     "precio": 1600,
     "foto": "https://i.postimg.cc/y8MLGjKJ/auri11011.jpg",
     "categoria": "AURICULARES C/CABLE",
-    "suspendido": true,
+    "suspendido": false,
     "fechaIngreso": 1793710720304
   },
   {
@@ -1020,7 +1011,7 @@
   {
     "id": 351,
     "nombre": "CABLE USB TIPO C IBEK 6 AMP",
-    "precio": 2100,
+    "precio": 2250,
     "foto": "https://i.postimg.cc/hv9wczS8/IMG-8045.jpg",
     "categoria": "CABLES CELULAR ",
     "suspendido": false,
@@ -1872,14 +1863,6 @@
     "fechaIngreso": 1795989215153
   },
   {
-    "id": 1775836947613,
-    "nombre": "CADENA LINGA GRUESA MOTO ",
-    "precio": 4650,
-    "foto": "https://i.postimg.cc/PJM54mJv/5f3e1900-fab7-43f8-b1d3-0d1357d399da.jpg",
-    "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": true
-  },
-  {
     "id": 1775837309021,
     "nombre": "LINTERNA MINERA RECARGABLE ",
     "precio": 4500,
@@ -2222,14 +2205,6 @@
     "fechaIngreso": 1795879148466
   },
   {
-    "id": 1782416063168,
-    "nombre": "AURICULAR MANOS LIBRES PRO MAX USB C  ",
-    "precio": 3200,
-    "foto": "https://i.postimg.cc/26Jdp6B0/55c49523-e289-4277-aef4-daf86a209770.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": false
-  },
-  {
     "id": 1782416293206,
     "nombre": "AURICULAR MANOS LIBRES SAMSNUNG S 20 ",
     "precio": 2300,
@@ -2271,7 +2246,7 @@
     "precio": 11900,
     "foto": "https://i.postimg.cc/PrbDyKK0/2109147c-94ae-41de-b695-70d16936dfb9.jpg",
     "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": false
+    "suspendido": true
   },
   {
     "id": 1782416978899,
@@ -2604,7 +2579,7 @@
     "precio": 6950,
     "foto": "https://i.postimg.cc/G3FxgKwd/4d3760ef-00ad-46d1-af46-338b47c148c2.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795880484898
   },
   {
@@ -3394,8 +3369,8 @@
   },
   {
     "id": 1793023840848,
-    "nombre": "CARGADOR I PHONE BATTERY PACK 20000 AMP.",
-    "precio": 20800,
+    "nombre": "CARGADOR I PHONE BATTERY PACK 10000 AMP.",
+    "precio": 19500,
     "foto": "https://i.postimg.cc/kgvy3nzy/9cebe628-3bb4-40e2-b7c0-ce3a1ff293e4.jpg",
     "categoria": "CARGADORES",
     "suspendido": false,
@@ -3779,15 +3754,6 @@
     "fechaIngreso": 1794316604203
   },
   {
-    "id": 1794316720102,
-    "nombre": "CORTADORA DE PELO USB RECARGABLE  CRT-110023",
-    "precio": 5450,
-    "foto": "https://i.postimg.cc/1X7d3bFz/09c3c100-6521-4b2c-bf36-6336fd03a6b6.jpg",
-    "categoria": "TODO PARA HOMBRES",
-    "suspendido": false,
-    "fechaIngreso": 1794316720102
-  },
-  {
     "id": 1794316827394,
     "nombre": "SET DE DESTORNILLADOR X 4 PCS + BUSCA POLO ",
     "precio": 6100,
@@ -3858,15 +3824,6 @@
     "categoria": "ILUMINACION",
     "suspendido": false,
     "fechaIngreso": 1795093616211
-  },
-  {
-    "id": 1795093940081,
-    "nombre": "CORTA PELO USB RECARGABLE 110020",
-    "precio": 5500,
-    "foto": "https://i.postimg.cc/597mRPLz/4ef8df09-1e5b-4a40-8187-05a0d61f0115.jpg",
-    "categoria": "TODO PARA HOMBRES",
-    "suspendido": false,
-    "fechaIngreso": 1795093940081
   },
   {
     "id": 1795094039857,
@@ -4078,7 +4035,7 @@
   {
     "id": 1796844203783,
     "nombre": "CABLE USB A I PHONE SOUL 3,1 SILICONA SOFT",
-    "precio": 3150,
+    "precio": 3100,
     "foto": "https://i.postimg.cc/Gp0svrYQ/d0cad057-a228-433d-858d-810a5d9f2778.jpg",
     "categoria": "CABLES CELULAR ",
     "suspendido": false,
