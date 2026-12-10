@@ -4049,5 +4049,23 @@
     "categoria": "CABLES CELULAR ",
     "suspendido": false,
     "fechaIngreso": 1796844271455
+  },
+  {
+    "id": 1796862997648,
+    "nombre": "VASO TAZA TERMICA DE 450 ML.",
+    "precio": 9300,
+    "foto": "https://i.postimg.cc/BQLXCgDq/1594b4af-be2a-43b9-8254-c3ccc7359404.jpg",
+    "categoria": "TERMOS Y VASOS",
+    "suspendido": false,
+    "fechaIngreso": 1796862997648
+  },
+  {
+    "id": 1796863108371,
+    "nombre": "CORTADORA DE PELO USB RECARGABLE 110023",
+    "precio": 5850,
+    "foto": "https://i.postimg.cc/VkPLWczz/23c04b01-6b32-4901-8677-c5185f0fc861.jpg",
+    "categoria": "TODO PARA HOMBRES",
+    "suspendido": false,
+    "fechaIngreso": 1796863108371
   }
 ]
