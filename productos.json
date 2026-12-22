@@ -23,7 +23,7 @@
     "precio": 1950,
     "foto": "https://i.postimg.cc/qBtffZYB/CAR-53006.jpg",
     "categoria": "CARGADORES",
-    "suspendido": true
+    "suspendido": false
   },
   {
     "id": 14,
@@ -1232,14 +1232,6 @@
     "fechaIngreso": 1795992996072
   },
   {
-    "id": 399,
-    "nombre": "SOLDADOR DE ESTAÑO LAPIZ",
-    "precio": 3100,
-    "foto": "https://i.postimg.cc/qq2MFhwv/IMG-8108.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": true
-  },
-  {
     "id": 401,
     "nombre": "LUBRICANTE W40 DE 163 G 240 ML",
     "precio": 4650,
@@ -1809,15 +1801,6 @@
     "fechaIngreso": 1793714211046
   },
   {
-    "id": 1774984831738,
-    "nombre": "CARGADOR ROYALCELL V8 2.4 ",
-    "precio": 2900,
-    "foto": "https://i.postimg.cc/RVTK4jKY/99d6793c-e769-4034-b198-1a6871a94118.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": false,
-    "fechaIngreso": 1795990249225
-  },
-  {
     "id": 1774985225294,
     "nombre": "CONSOLA 400 EN 1",
     "precio": 15700,
@@ -1843,15 +1826,6 @@
     "categoria": "NIÑOS",
     "suspendido": false,
     "fechaIngreso": 1796004897413
-  },
-  {
-    "id": 1775836551816,
-    "nombre": "SET DE SACA CORCHO ",
-    "precio": 13800,
-    "foto": "https://i.postimg.cc/wvGtN5tN/f9792a70-67c0-4dd1-8fe1-2c793daea12e.jpg",
-    "categoria": "HOGAR",
-    "suspendido": false,
-    "fechaIngreso": 1795996980033
   },
   {
     "id": 1775836622645,
@@ -1950,15 +1924,6 @@
     "foto": "https://i.postimg.cc/HkMPfJtt/fb347458-710b-47b9-96b3-41732358e9c8.jpg",
     "categoria": "COMPUTACION",
     "suspendido": false
-  },
-  {
-    "id": 1777558837392,
-    "nombre": "ZAPATILLA REFORZADO CON CORTE DE CORRIENTE",
-    "precio": 10800,
-    "foto": "https://i.postimg.cc/zXZRYF8s/855d6868-b81c-4564-b19e-9082196a7f7d.jpg",
-    "categoria": "ELECTRICIDAD ",
-    "suspendido": false,
-    "fechaIngreso": 1795991248732
   },
   {
     "id": 1777558859216,
@@ -2196,15 +2161,6 @@
     "fechaIngreso": 1795989258041
   },
   {
-    "id": 1782415897573,
-    "nombre": "AURICULAR MANOS LIBRES  FICHA TIPO C CAJA ACRILICA",
-    "precio": 3950,
-    "foto": "https://i.postimg.cc/Znd5QDJd/1f37c2f6-688a-49b3-8fcd-69ad8c566d3e.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
-    "fechaIngreso": 1795879148466
-  },
-  {
     "id": 1782416293206,
     "nombre": "AURICULAR MANOS LIBRES SAMSNUNG S 20 ",
     "precio": 2300,
@@ -2239,14 +2195,6 @@
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
     "fechaIngreso": 1795991858251
-  },
-  {
-    "id": 1782416930042,
-    "nombre": "CANDADO PARA MOTO REFORZADO ",
-    "precio": 11900,
-    "foto": "https://i.postimg.cc/PrbDyKK0/2109147c-94ae-41de-b695-70d16936dfb9.jpg",
-    "categoria": "TODO PARA BICI Y MOTOS ",
-    "suspendido": true
   },
   {
     "id": 1782416978899,
@@ -2369,15 +2317,6 @@
     "fechaIngreso": 1793722494232
   },
   {
-    "id": 1785763854897,
-    "nombre": "AURICULAR MANOS LIBRES TIPO C JBL ",
-    "precio": 4600,
-    "foto": "https://i.postimg.cc/y6tXgbWH/4357e241-3ecc-4881-8266-466ae7589380.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
-    "fechaIngreso": 1795879383946
-  },
-  {
     "id": 1785763992905,
     "nombre": "ESPEJO CON LUZ LED FORMA CORAZON ",
     "precio": 8100,
@@ -2402,15 +2341,6 @@
     "categoria": "HERRAMIENTAS",
     "suspendido": false,
     "fechaIngreso": 1795991483535
-  },
-  {
-    "id": 1785767456841,
-    "nombre": "LAMPARA DE ESCRITORIO T-308",
-    "precio": 8300,
-    "foto": "https://i.postimg.cc/XJfPhTs9/a61bee94-1443-419b-a630-27a515a1a3cc.jpg",
-    "categoria": "ILUMINACION",
-    "suspendido": false,
-    "fechaIngreso": 1793720635049
   },
   {
     "id": 1785767795013,
@@ -2448,15 +2378,6 @@
     "suspendido": false
   },
   {
-    "id": 1785769652318,
-    "nombre": "SET DE LLAVES TUBO CAJA X 40 PCS GRANDE ",
-    "precio": 13500,
-    "foto": "https://i.postimg.cc/ZRmL20BF/9bdbb16a-2538-4dbd-9881-ed5e08070388.jpg",
-    "categoria": "HERRAMIENTAS",
-    "suspendido": false,
-    "fechaIngreso": 1795993209252
-  },
-  {
     "id": 1785873036391,
     "nombre": "CINTA TEFLON 3/4\"",
     "precio": 900,
@@ -2475,15 +2396,6 @@
     "fechaIngreso": 1795991894825
   },
   {
-    "id": 1785873807418,
-    "nombre": "CABEZAL HYTOSHY CARGA ULTRA RAPIDA 100W CON ENTRADA USB + C ",
-    "precio": 6300,
-    "foto": "https://i.postimg.cc/NfLX3D5M/b7dbcb8a-5a2b-4ea1-bbf4-81587eb92564.jpg",
-    "categoria": "CARGADORES",
-    "suspendido": false,
-    "fechaIngreso": 1795988838432
-  },
-  {
     "id": 1785873944851,
     "nombre": "CARGADOR ROYALCELL TIPO C 3.4",
     "precio": 3450,
@@ -2491,15 +2403,6 @@
     "categoria": "CARGADORES",
     "suspendido": false,
     "fechaIngreso": 1795990217474
-  },
-  {
-    "id": 1786028659460,
-    "nombre": "CORTADORA DE PELO USB RECARGLE DE METAL",
-    "precio": 6300,
-    "foto": "https://i.postimg.cc/HsM9ZbBt/a5061dac-2fe9-44f5-a241-c40f86ca6ce2.jpg",
-    "categoria": "TODO PARA HOMBRES",
-    "suspendido": false,
-    "fechaIngreso": 1793725932978
   },
   {
     "id": 1786028784820,
@@ -2581,15 +2484,6 @@
     "categoria": "AURICULARES INALAMBRICOS",
     "suspendido": true,
     "fechaIngreso": 1795880484898
-  },
-  {
-    "id": 1786629577882,
-    "nombre": "LINTERNA USB RECARGABLE BLISTER ",
-    "precio": 4200,
-    "foto": "https://i.postimg.cc/d3wrKMP8/a3ddcee8-35df-4fd4-aab9-7918c83a5f50.jpg",
-    "categoria": "ILUMINACION",
-    "suspendido": false,
-    "fechaIngreso": 1795998278369
   },
   {
     "id": 1786629867383,
@@ -2696,7 +2590,7 @@
     "precio": 8400,
     "foto": "https://i.postimg.cc/jSLMF7k0/356324ef-3071-4fd4-8adf-d3689b1e59de.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1796006645715
   },
   {
@@ -2731,7 +2625,7 @@
     "precio": 2450,
     "foto": "https://i.postimg.cc/dVRpdMpb/e359eaa8-74d8-4330-97e1-c310fc80ab58.jpg",
     "categoria": "HOGAR",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795995463591
   },
   {
@@ -2740,7 +2634,7 @@
     "precio": 17500,
     "foto": "https://i.postimg.cc/m2vsqF9x/ec34bcbc-ae42-44ae-95a0-1d0f99ab159e.jpg",
     "categoria": "RELOJES",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1793722777416
   },
   {
@@ -3046,15 +2940,6 @@
     "fechaIngreso": 1796004908997
   },
   {
-    "id": 1790602697003,
-    "nombre": "AURICULAR MANOS LIBRE BOLSA COMUN ",
-    "precio": 1600,
-    "foto": "https://i.postimg.cc/9XKGVgy4/5280be90-d7bb-48e6-bb00-8c27bf6d2207.jpg",
-    "categoria": "AURICULARES C/CABLE",
-    "suspendido": false,
-    "fechaIngreso": 1795879075675
-  },
-  {
     "id": 1790602969746,
     "nombre": "BOTELLA TERMICA DEPORTIVA COLORES 500ML ",
     "precio": 12700,
@@ -3074,21 +2959,12 @@
   },
   {
     "id": 1790603918145,
-    "nombre": "ZAPATILLA 6 ENCHUFES + 3 USB + 1 TIPO C + CORTE CORRIENTE ",
+    "nombre": "ZAPATILLA 4 ENCHUFES + 3 USB + 1 TIPO C + CORTE CORRIENTE ",
     "precio": 10500,
     "foto": "https://i.postimg.cc/y8sWz2Yd/71ba96e1-3968-48f0-b52a-6fb63995ae9a.jpg",
     "categoria": "ELECTRICIDAD ",
     "suspendido": false,
     "fechaIngreso": 1793715109965
-  },
-  {
-    "id": 1790604053726,
-    "nombre": "AURICULAR VINCHA UNICORNIO ",
-    "precio": 9300,
-    "foto": "https://i.postimg.cc/7Z9hPXfp/d1341995-0052-4e95-8b84-aa12e2a9fab5.jpg",
-    "categoria": "AURICULARES VINCHA",
-    "suspendido": false,
-    "fechaIngreso": 1793711318623
   },
   {
     "id": 1790604114109,
@@ -3261,7 +3137,7 @@
   },
   {
     "id": 1790950162957,
-    "nombre": "CORTA PELO 5 W 800 MAH VINTAGE ",
+    "nombre": "CORTA PELO 5 W 800 MAH VINTAGE 110022",
     "precio": 10700,
     "foto": "https://i.postimg.cc/SQHh0hJ6/0f80d955-9b08-4dbf-bd8b-9c4b4f9e4ae6.jpg",
     "categoria": "TODO PARA HOMBRES",
@@ -3292,17 +3168,8 @@
     "precio": 7500,
     "foto": "https://i.postimg.cc/fbScrmFS/7057cb10-41e2-4455-b777-ad936982b2fd.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1795880056018
-  },
-  {
-    "id": 1790950743390,
-    "nombre": "AURICULAR BT INALAMBRICO JK 605",
-    "precio": 8900,
-    "foto": "https://i.postimg.cc/YqSmPQL3/9ce3c1da-9e3b-42cb-afe1-52e771566b6e.jpg",
-    "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
-    "fechaIngreso": 1795880075682
   },
   {
     "id": 1790951486153,
@@ -3530,14 +3397,6 @@
     "fechaIngreso": 1795994839564
   },
   {
-    "id": 1793052819916,
-    "nombre": "ORGANIZADOR DE ZAPATOS",
-    "precio": 20500,
-    "foto": "https://i.postimg.cc/447C6p6M/b192aa5f-6e20-4a8e-9a09-93eb23293a40.jpg",
-    "categoria": "HOGAR",
-    "suspendido": true
-  },
-  {
     "id": 1793052887433,
     "nombre": "COLADOR 12 CM DE DIAMETRO ",
     "precio": 1850,
@@ -3709,15 +3568,6 @@
     "fechaIngreso": 1793731653495
   },
   {
-    "id": 1793731743904,
-    "nombre": "CONTROL NOGA PARA CONSOLAS Y PC ",
-    "precio": 8200,
-    "foto": "https://i.postimg.cc/KjDvjqmf/1ccc5df3-73b1-4bfb-a08c-492e2eaad78a.jpg",
-    "categoria": "COMPUTACION",
-    "suspendido": false,
-    "fechaIngreso": 1793731743904
-  },
-  {
     "id": 1794316357596,
     "nombre": "SOLDADOR 60W ",
     "precio": 5400,
@@ -3750,7 +3600,7 @@
     "precio": 6500,
     "foto": "https://i.postimg.cc/L5xcZnch/ef521c4d-d449-4b84-a8a7-5acb85f066d3.jpg",
     "categoria": "AURICULARES INALAMBRICOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1794316604203
   },
   {
@@ -3970,15 +3820,6 @@
     "fechaIngreso": 1796066593182
   },
   {
-    "id": 1796067141157,
-    "nombre": "DISPENSER DE AGUA INTELIGENTE ",
-    "precio": 14900,
-    "foto": "https://i.postimg.cc/nhg2qBfF/e58de4d1-f60b-4782-9752-8f6641b9d610.jpg",
-    "categoria": "HOGAR",
-    "suspendido": false,
-    "fechaIngreso": 1796067141158
-  },
-  {
     "id": 1796843421948,
     "nombre": "PARLANTE BT INALAMBRICO MINI PORTATIL KTS 2226",
     "precio": 9400,
@@ -4056,7 +3897,7 @@
     "precio": 9300,
     "foto": "https://i.postimg.cc/BQLXCgDq/1594b4af-be2a-43b9-8254-c3ccc7359404.jpg",
     "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
+    "suspendido": true,
     "fechaIngreso": 1796862997648
   },
   {
