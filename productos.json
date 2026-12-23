@@ -1675,14 +1675,6 @@
     "fechaIngreso": 1793722567784
   },
   {
-    "id": 509,
-    "nombre": "MICROFONO KARAOKE",
-    "precio": 7900,
-    "foto": "https://i.postimg.cc/c6yK6CfB/IMG-8227.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": true
-  },
-  {
     "id": 512,
     "nombre": "PENDRIVE SANDISK 16 GB",
     "precio": 12000,
@@ -2308,15 +2300,6 @@
     "fechaIngreso": 1795996041074
   },
   {
-    "id": 1784746009797,
-    "nombre": "PARLANTE BT INALAMBRICO POP ART 3 PLG ",
-    "precio": 9400,
-    "foto": "https://i.postimg.cc/5tNfrRTT/0fef2119-cdb7-43ff-8f3e-86974139383d.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1793722494232
-  },
-  {
     "id": 1785763992905,
     "nombre": "ESPEJO CON LUZ LED FORMA CORAZON ",
     "precio": 8100,
@@ -2567,24 +2550,6 @@
     "fechaIngreso": 1793722236920
   },
   {
-    "id": 1786806194764,
-    "nombre": "PARLANTE BT INALAMBRICO CON MICROFONO GTS - 2265",
-    "precio": 12000,
-    "foto": "https://i.postimg.cc/25xr9MKq/098e3b66-b7a6-44e0-b8bc-d5a032104f1b.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1793722211929
-  },
-  {
-    "id": 1786806357132,
-    "nombre": "MICROFONO COMUN CON CABLE FICHA 6,5 MM",
-    "precio": 3900,
-    "foto": "https://i.postimg.cc/vH9BLqbh/b98e3582-577e-4f45-9944-ab3173d1bd58.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1793722055345
-  },
-  {
     "id": 1786806546484,
     "nombre": "BOTELLA DE ACERO DE 750 ML",
     "precio": 8400,
@@ -2663,15 +2628,6 @@
     "categoria": "TECNOLOGIA",
     "suspendido": false,
     "fechaIngreso": 1796006402461
-  },
-  {
-    "id": 1787527094229,
-    "nombre": "RADIO BLUETOOTH AM FM RECARGABLE + PANEL SOLAR KTF-1668",
-    "precio": 24800,
-    "foto": "https://i.postimg.cc/G3KzhGmz/108c2890-d3c3-4e52-af86-21dc59bba9bb.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1793722593400
   },
   {
     "id": 1787527197219,
@@ -3721,15 +3677,6 @@
     "fechaIngreso": 1795095197529
   },
   {
-    "id": 1795095274241,
-    "nombre": "PARLANTE BT INALAMBRICO GTS 2265",
-    "precio": 11950,
-    "foto": "https://i.postimg.cc/KYKX19Lf/20b20b22-6001-47dc-a35a-b49ce897f895.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1795095274241
-  },
-  {
     "id": 1795095377676,
     "nombre": "PARLANTE BT INALAMBRICO PANEL SOLAR Y LINTERNA KTS 2031",
     "precio": 11400,
@@ -3737,15 +3684,6 @@
     "categoria": "PARLANTES",
     "suspendido": false,
     "fechaIngreso": 1795095377677
-  },
-  {
-    "id": 1795095512809,
-    "nombre": "RADIO PARLANTE TF/USB CARGA SOLAR KTF 2417",
-    "precio": 21900,
-    "foto": "https://i.postimg.cc/9MVB60Wg/36fa7469-90c5-4584-9fd4-23b6ecd34ba0.jpg",
-    "categoria": "PARLANTES",
-    "suspendido": false,
-    "fechaIngreso": 1795095512809
   },
   {
     "id": 1795095641672,
@@ -3908,5 +3846,149 @@
     "categoria": "TODO PARA HOMBRES",
     "suspendido": false,
     "fechaIngreso": 1796863108371
+  },
+  {
+    "id": 1798049197920,
+    "nombre": "AURICULAR BT GATITO VINCHA ",
+    "precio": 6750,
+    "foto": "https://i.postimg.cc/3xNwfsY8/b1325a20-9f00-49b3-b5a3-cae774419ba2.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1798049197921
+  },
+  {
+    "id": 1798049241843,
+    "nombre": "AURICULAR BT GATITO CON LUZ ",
+    "precio": 9450,
+    "foto": "https://i.postimg.cc/zBZXB3Wd/66970120-2c5d-4d12-ae18-f16253ebd664.jpg",
+    "categoria": "AURICULARES VINCHA",
+    "suspendido": false,
+    "fechaIngreso": 1798049241843
+  },
+  {
+    "id": 1798049352315,
+    "nombre": "RADIO BT PARLANTE + PANEL SOLAR KTF 2523 ",
+    "precio": 17050,
+    "foto": "https://i.postimg.cc/NM6GrYkh/456eda72-69bc-4081-a4d8-44be04b42c89.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1798049352315
+  },
+  {
+    "id": 1798049493243,
+    "nombre": "CARGADOR CABEZAL ENTRADA TIPO C 21W ",
+    "precio": 3200,
+    "foto": "https://i.postimg.cc/FKgsYNxq/b242815c-94b6-417d-af0b-a6299c604165.jpg",
+    "categoria": "CARGADORES",
+    "suspendido": false,
+    "fechaIngreso": 1798049493243
+  },
+  {
+    "id": 1798049576498,
+    "nombre": "CARGADOR CABEZAL CARGA RAPIDA 120W 3 ENTRDAS USB + 2 TIPO C ",
+    "precio": 5250,
+    "foto": "https://i.postimg.cc/cHx1Y29K/45635d63-a63e-4776-bf51-c550dd7d29a9.jpg",
+    "categoria": "CARGADORES",
+    "suspendido": false,
+    "fechaIngreso": 1798049576498
+  },
+  {
+    "id": 1798049659731,
+    "nombre": "CABEZAL USB 1AMP ",
+    "precio": 1650,
+    "foto": "https://i.postimg.cc/Zn0Ts3zG/1a811c4a-66a3-4d52-b8f1-547f5fb4c17d.jpg",
+    "categoria": "CARGADORES",
+    "suspendido": false,
+    "fechaIngreso": 1798049659731
+  },
+  {
+    "id": 1798049711939,
+    "nombre": "AURICULAT BT INALAMBRICO JK 603 ",
+    "precio": 6900,
+    "foto": "https://i.postimg.cc/gj5GCJY2/3ef34325-d7ce-43cd-b0f1-f0b830f31447.jpg",
+    "categoria": "AURICULARES INALAMBRICOS",
+    "suspendido": false,
+    "fechaIngreso": 1798049711939
+  },
+  {
+    "id": 1798050426444,
+    "nombre": "RELOJ SMART 7 MALLAS EN 1 ",
+    "precio": 15700,
+    "foto": "https://i.postimg.cc/1XZzXXkj/ef5fa177-d7e4-44b0-97b1-f55d5238e351.jpg",
+    "categoria": "RELOJES",
+    "suspendido": false,
+    "fechaIngreso": 1798050426445
+  },
+  {
+    "id": 1798050722082,
+    "nombre": "SOPORTE TV REFORZADO CON BRAZO FLEXIBLE 32-65PLG ",
+    "precio": 20250,
+    "foto": "https://i.postimg.cc/6qLpvwwt/3eaa7018-b3ea-4970-bdfc-f2ed87f47239.jpg",
+    "categoria": "VARIOS",
+    "suspendido": false,
+    "fechaIngreso": 1798050722082
+  },
+  {
+    "id": 1798051118938,
+    "nombre": "CABLE  USB A TIPO C 2.4 SOUL MALLADO  ",
+    "precio": 3150,
+    "foto": "https://i.postimg.cc/66GjNq5J/648bea2b-84e8-45b9-bd50-2eba6c0846bd.jpg",
+    "categoria": "CABLES CELULAR ",
+    "suspendido": false,
+    "fechaIngreso": 1798051118938
+  },
+  {
+    "id": 1798051811963,
+    "nombre": "AURICULAR MANOS LIBRES FICHA C SAMNSUNG  ",
+    "precio": 3750,
+    "foto": "https://i.postimg.cc/2jBcfy86/c8230d00-15bb-4608-a628-effd0a607d48.jpg",
+    "categoria": "AURICULARES C/CABLE",
+    "suspendido": false,
+    "fechaIngreso": 1798051811963
+  },
+  {
+    "id": 1798051895001,
+    "nombre": "RADIO VINTAGE BT USB RECARGABLE KTF 1641 ",
+    "precio": 20650,
+    "foto": "https://i.postimg.cc/9Xq8j0Fq/86b29318-e176-4263-ae18-a0319f315a48.jpg",
+    "categoria": "PARLANTES",
+    "suspendido": false,
+    "fechaIngreso": 1798051895001
+  },
+  {
+    "id": 1798051971961,
+    "nombre": "CABLE CARGA RAPIDA 68W TIPO C A TIPO C HITOSHY ",
+    "precio": 2200,
+    "foto": "https://i.postimg.cc/jd08qTLW/27437e58-5b11-4ad9-a7f8-5a5af1380857.jpg",
+    "categoria": "CABLES CELULAR ",
+    "suspendido": false,
+    "fechaIngreso": 1798051971961
+  },
+  {
+    "id": 1798052024953,
+    "nombre": "AURICULAR MANOS LIBRE BOLSA COMUN COLORES ",
+    "precio": 1400,
+    "foto": "https://i.postimg.cc/L6Ky4SnQ/fe466d52-0005-462f-b3c8-bb6d13434fcd.jpg",
+    "categoria": "AURICULARES C/CABLE",
+    "suspendido": false,
+    "fechaIngreso": 1798052024953
+  },
+  {
+    "id": 1798052374657,
+    "nombre": "AURICULAR BT INALAMBRICO JK 602 ",
+    "precio": 6600,
+    "foto": "https://i.postimg.cc/3JXtdqvc/e4b5421b-4824-44ab-8df2-588d8211f48f.jpg",
+    "categoria": "AURICULARES INALAMBRICOS",
+    "suspendido": false,
+    "fechaIngreso": 1798052374658
+  },
+  {
+    "id": 1798053031363,
+    "nombre": "BOTELLA DEPORTIVA SISTEMA PLUSH DE APERTURA 750ML  ",
+    "precio": 10100,
+    "foto": "https://i.postimg.cc/7P25M8XN/04011b73-b58a-49c8-9cb2-81267829a142.jpg",
+    "categoria": "TERMOS Y VASOS",
+    "suspendido": false,
+    "fechaIngreso": 1798053031363
   }
 ]
